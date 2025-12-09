@@ -1,0 +1,2480 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data Annotation Services for AI/ML Models</title>
+    <meta
+      name="description"
+      content="Struggling with slow delivery or accuracy issues? Our data annotation outsourcing services turn complex datasets into reliable, model-ready assets."
+    />
+    <meta name="keywords" content="data annotation, data annotation services" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://d1585q1wairh36.cloudfront.net/assets/LP/font.css"
+    />
+    <meta
+      property="og:image"
+      content="https://d1585q1wairh36.cloudfront.net/assets/Logo/Logo.svg"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="https://fbspl.com/assets/favicon/apple-icon-180x180.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="https://fbspl.com/assets/favicon/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="https://fbspl.com/assets/favicon/favicon-16x16.png"
+    />
+    <link rel="stylesheet" href="https://use.typekit.net/gpj3qcl.css" />
+    <link
+      rel="stylesheet"
+      href="https://d1585q1wairh36.cloudfront.net/assets/LP/DM2/style.css"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="https://d1585q1wairh36.cloudfront.net/assets/LP/DA/Vector.png"
+    />
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+          "gtm.start": new Date().getTime(),
+          event: "gtm.js",
+        });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-NLW7BR4R");
+    </script>
+    <!-- End Google Tag Manager -->
+  </head>
+  <body style="overflow-x: hidden; scroll-behavior: smooth">
+    <style>
+      .annot-section {
+        background: url("https://d1585q1wairh36.cloudfront.net/assets/LP/DA/Group 131533.png")
+          right center no-repeat;
+        background-size: 46% 100%;
+        padding: 60px 20px;
+      }
+
+      .text-content {
+        max-width: 55%;
+      }
+      .wr {
+        max-width: 1420px;
+        margin-inline: auto;
+      }
+      .banner1 {
+        background: url("https://d1585q1wairh36.cloudfront.net/assets/LP/DA/Vector.png")
+          left center no-repeat;
+        background-size: 49% 100%;
+      }
+      .bannerText {
+        max-width: 53%;
+        margin-left: auto;
+      }
+      @media (max-width: 768px) {
+        .annot-section {
+          background: none;
+        }
+
+        .banner1 {
+          background: none;
+          padding-inline: 10%;
+        }
+        .bannerText {
+          max-width: 100%;
+          margin-left: 0;
+        }
+
+        .text-content {
+          max-width: 100%;
+        }
+      }
+
+      .t-primary {
+        color: var(--primary) !important;
+      }
+      .tickUL li {
+        margin-bottom: 10px;
+      }
+      .tickUL.white {
+        li::before {
+          background-image: url("https://d1585q1wairh36.cloudfront.net/assets/Icon/white-tick.svg");
+        }
+      }
+      .ckBeforewhite::before {
+        content: "";
+        display: inline-block;
+        width: 20px;
+        height: 20px;
+        background-image: url("https://d1585q1wairh36.cloudfront.net/assets/Icon/black-tick.svg");
+        background-size: contain;
+        background-repeat: no-repeat;
+        margin-inline: 10px;
+        vertical-align: middle;
+      }
+      .stepImg {
+        width: 60%;
+      }
+      @media (max-width: 700px) {
+        .stepImg {
+          width: 75%;
+        }
+        .imge {
+          width: 250px;
+          margin-bottom: 20px;
+          margin-inline: auto;
+        }
+      }
+      .ctaBack {
+        background: url(https://d1585q1wairh36.cloudfront.net/assets/LP/DC/ctaBack.png)
+            center no-repeat,
+          linear-gradient(180deg, #002cce 0%, #000000 100%);
+      }
+      .serviceCards {
+        text-align: left;
+      }
+      .bg-group {
+        background: url("https://d1585q1wairh36.cloudfront.net/assets/LP/ILP/boundingbox1.png")
+            center no-repeat,
+          linear-gradient(
+            180deg,
+            rgba(2, 44, 238, 0.8) 0%,
+            rgba(0, 23, 111, 0.8) 100%
+          );
+      }
+      .bg-second {
+        background: url("https://d1585q1wairh36.cloudfront.net/assets/LP/DA/Shape Bg.png")
+          center no-repeat;
+        background-size: 99%;
+      }
+      .bluemark {
+        bottom: 4%;
+        right: 6%;
+        top: auto;
+        left: auto;
+        width: 40px;
+        height: 40px;
+      }
+      .slick-track {
+        display: flex;
+      }
+      .trusted-slide-track.blck > .trust-slide {
+        img {
+          transition: transform 0.3s ease, box-shadow 0.3s ease;
+          filter: grayscale(1);
+          border-radius: 20px;
+        }
+        &:hover {
+          img {
+            filter: grayscale(0);
+            transform: translateY(-5px);
+            box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+          }
+        }
+      }
+      .bb-blue {
+        border-bottom: 1px solid #002cee;
+      }
+      .accordion-button::after {
+        background-image: url("https://d1585q1wairh36.cloudfront.net/assets/LP/AI/minus.png") !important;
+        background-size: 2rem;
+        width: 2rem;
+        height: 2rem;
+      }
+      .collapsed.accordion-button::after {
+        background-image: url("https://d1585q1wairh36.cloudfront.net/assets/LP/AI/plus.png") !important;
+        background-size: 2rem;
+        height: 2rem;
+        width: 2rem;
+      }
+      .BlueBorder {
+        border: 1px solid var(--primary);
+        border-radius: 10px;
+        min-width: 350px;
+        margin-inline: 10px;
+        height: auto;
+      }
+      .scrollslider {
+        flex-wrap: nowrap;
+        display: flex;
+        overflow-x: scroll;
+        -webkit-overflow-scrolling: touch;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+        overflow-y: hidden;
+        margin-top: 36px;
+        cursor: grab;
+        user-select: none;
+        -webkit-user-select: none;
+
+        -ms-user-select: none;
+        &:active {
+          cursor: grabbing;
+        }
+      }
+      .slideIni {
+        min-width: min(500px, 85%);
+        margin-right: 15px;
+        height: auto;
+      }
+      .clickBtn {
+        border: 1px solid #cecece;
+      }
+      .clickBtn.active::after {
+        right: -22px;
+        top: 57%;
+        transform: rotateZ(270deg) translate(50%);
+        bottom: auto;
+        left: auto;
+      }
+      .two-column-list {
+        display: flex;
+        flex-wrap: wrap;
+        /* max-width: 400px; */
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .two-column-list li {
+        width: 50%;
+        box-sizing: border-box;
+      }
+      .timeline-wrapper {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        padding-left: 30px;
+      }
+
+      .timeline-wrapper::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 18px;
+        width: 2px;
+        background-color: #d9d9d9;
+      }
+
+      .timeline-step {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        position: relative;
+      }
+
+      .icon-circle {
+        width: 36px;
+        height: 36px;
+        background-color: #fff;
+        border-radius: 50%;
+        border: 2px solid #d9d9d9;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        color: #000;
+        z-index: 1;
+      }
+
+      .step-label {
+        background-color: #f5f7ff;
+        color: #000;
+        padding: 10px 16px;
+        border-radius: 30px 0 0 30px;
+        font-weight: 500;
+        flex: 1;
+      }
+
+      .highlighted {
+        color: #0055ff;
+        font-weight: 600;
+      }
+    </style>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-NLW7BR4R"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <nav class="navbar navbar-expand-lg bg-white py-lg-0">
+      <div class="container">
+        <a
+          href="https://www.fbspl.com/services/data-annotation-services"
+          target="_blank"
+        >
+          <img
+            src="https://d1585q1wairh36.cloudfront.net/assets/Logo/Logo.svg"
+            alt="FBSPL LOGO"
+            class="header-logo ps-2"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul
+            class="navbar-nav mb-2 mb-lg-0 ms-auto py-3"
+            style="align-items: baseline"
+          >
+            <li class="nav-item me-4 mt-3 mt-lg-0">
+              <a href="#aboutFBSPL" class="" onclick="closeNavbar()">
+                <h6 class="font-22-16 fw-400 text-md-end text-black">
+                  About Us
+                </h6>
+              </a>
+            </li>
+            <li class="nav-item me-4 mt-3 mt-lg-0">
+              <a href="#why-us" class="" onclick="closeNavbar()">
+                <h6 class="font-22-16 fw-400 text-md-end text-black">Why Us</h6>
+              </a>
+            </li>
+            <li class="nav-item me-4 mt-3 mt-lg-0">
+              <a href="#Services" class="" onclick="closeNavbar()">
+                <h6 class="font-22-16 fw-400 text-md-end text-black">
+                  Services
+                </h6>
+              </a>
+            </li>
+
+            <li class="nav-item me-4 mt-3 mt-lg-0">
+              <a href="tel:+12409790061" class="text-primary font-22-16">
+                <span
+                  ><img
+                    src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/phone-call.svg"
+                    alt="phone"
+                    width="25px"
+                    height="25px" /></span
+                >+1-240-979-0061
+              </a>
+            </li>
+            <li class="nav-item mt-3 mt-lg-0">
+              <a
+                href="#Getintouch"
+                class="CTA-Zindex anchorCTA mb-2"
+                onclick="closeNavbar()"
+              >
+                <button class="navCTA font-22-16">Get Solution</button>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div style="background-color: #fbfbff">
+      <section class="wr" style="max-width: 1880px; background-color: #fbfbff">
+        <div class="banner1">
+          <div class="py-5 pb-md-0 bannerText">
+            <div
+              class="d-flex flex-column text-white text-center text-md-start pe-lg-4"
+            >
+              <h3 class="text-orange fw-500 font-34-19">
+                Get 100% accurately labeled data & 97%+ client retention
+              </h3>
+              <h1 class="font-Big fw-700 t-primary">
+                Accelerate AI/ML Development with Expert Data Annotation
+                Services
+              </h1>
+
+              <p class="card-text font-24-16 fw-400 my-3 text-black">
+                <strong>Outsource data annotation services</strong> to build
+                smarter models & context-rich training datasets. Our
+                <strong>global workforce and advanced data labeling</strong>
+                workflows handle high-volume annotation tasks with
+                <strong>minimal turnaround time</strong>, so you can
+                <strong>scale without hiring</strong> and drive real-world
+                decisions with precision.
+              </p>
+              <form id="bannerForm">
+                <div class="row">
+                  <div class="col-12" id="topMail">
+                    <input
+                      type="email"
+                      class="form-control book_meeting_input"
+                      placeholder="Email Adddress*"
+                      name="email"
+                      required=""
+                      id="emailShow"
+                      oninput="showFullForm()"
+                    />
+                  </div>
+                  <div class="col-md-6 col-12 d-none">
+                    <input
+                      type="text"
+                      class="form-control book_meeting_input"
+                      placeholder="Full Name*"
+                      name="firstname"
+                      required=""
+                      title="Only letters and spaces are allowed."
+                      oninput="validateInput(this)"
+                    />
+                  </div>
+                  <div class="col-12 col-md-6 d-none">
+                    <input
+                      type="tel"
+                      class="form-control book_meeting_input"
+                      placeholder="Phone*"
+                      name="phone"
+                      required
+                      oninput="this.value = this.value.replace(/[^0-9]/g, '');"
+                    />
+                  </div>
+                  <div class="col-md-6 col-12 d-none">
+                    <input
+                      type="text"
+                      class="form-control book_meeting_input"
+                      placeholder="Website*"
+                      name="website"
+                      required=""
+                      title="Please enter a valid URL (e.g., https://example.com)"
+                    />
+                  </div>
+                  <div class="col-md-6 col-12 d-none">
+                    <input
+                      type="text"
+                      class="form-control book_meeting_input"
+                      placeholder="Country*"
+                      name="country"
+                      required
+                      oninput="validateInput(this)"
+                    />
+                  </div>
+                  <div class="col-md-6 col-12 d-none">
+                    <input
+                      type="text"
+                      class="form-control book_meeting_input"
+                      placeholder="Share your requirement"
+                      name="share_your_requirement"
+                      oninput="validateInput(this)"
+                    />
+                  </div>
+                  <div class="col-md-12 col-12" id="other_services"></div>
+                </div>
+                <div
+                  class="d-flex align-items-center justify-content-center my-3"
+                >
+                  <div class="d-flex justify-content-center">
+                    <a href="#Getintouch">
+                      <button class="blueBtn fw-500" type="submit">
+                        Label your data today
+                        <img
+                          src="https://d1585q1wairh36.cloudfront.net/assets/LP/WCTA.png"
+                          width="30"
+                          class="ms-3"
+                        />
+                      </button>
+                    </a>
+                  </div>
+                </div>
+              </form>
+              <!-- <img
+                src="https://d1585q1wairh36.cloudfront.net/assets/LP/DA/Group 5.png"
+                class="ms-auto d-none d-md-block"
+                width="100"
+              /> -->
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="position-relative py-5">
+      <div class="container">
+        <h3
+          class="font-48-30 text-black fw-bold mb-3 text-center text-md-start"
+        >
+          Trusted by
+          <span style="font-weight: 700 !important"
+            >550+ Leading Businesses </span
+          >Like Yours
+        </h3>
+        <div class="trusted-slider-logo">
+          <div class="trusted-slide-track blck">
+            <div class="trust-slide">
+              <img
+                alt="All Care Consultants, Inc "
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/AllCare.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="Alternative Claim Management"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/alternative.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="Chapman Insurance Group"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/chapman.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="CRS Insurance Brokerage"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/CRS.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="chrp"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/chrp.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="Western Gold Insurance Agency"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/wg.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="All Care Consultants"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/AllCare.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="Alternative Claim Management "
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/alternative.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="Chapman Insurance Group"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/chapman.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="CRS Insurance Brokerage"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/CRS.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="chrp"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/chrp.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="Western Gold Insurance"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/wg.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="All Care Consultants"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/AllCare.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="Alternative Claim Management "
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/alternative.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="Chapman Insurance Group"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/chapman.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="CRS Insurance Brokerage"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/CRS.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="chrp"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/chrp.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="Western Gold Insurance"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/wg.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="All Care Consultants"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/AllCare.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="Alternative Claim Management "
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/alternative.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="Chapman Insurance Group"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/chapman.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="CRS Insurance Brokerage"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/CRS.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="chrp"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/chrp.svg"
+                class=""
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                alt="Western Gold Insurance"
+                height="120px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/services/assets-logos/wg.svg"
+                class=""
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-6 bg-second" id="aboutFBSPL">
+      <div class="container position-relative">
+        <img
+          src="https://d1585q1wairh36.cloudfront.net/assets/LP/DA/Group 11.png"
+          class="position-absolute d-none d-md-block"
+          style="top: -12%; width: 100px; right: -8%"
+          loading="lazy"
+        />
+        <div class="row">
+          <div class="col-lg-4 d-none d-lg-flex position-relative">
+            <img
+              src="https://d1585q1wairh36.cloudfront.net/assets/LP/DM2/dotted-circle.png"
+              class="position-absolute d-none d-md-block"
+              style="bottom: -7%; width: 100px; right: -6%"
+              loading="lazy"
+            />
+            <img
+              src="https://d1585q1wairh36.cloudfront.net/assets/LP/DA/Rectangle 38913.png"
+              class="img-fluid"
+            />
+          </div>
+          <div class="col-lg-8">
+            <h1 class="font-48-30 text-black mb-3">About us</h1>
+            <p class="fs-22 mt-4 mb-5">
+              Since 2006, we’ve been powering businesses with smart, scalable
+              outsourcing solutions. As a leader in
+              <b class="t-primary fw-700"
+                >Business Process Management and Consulting</b
+              >, we specialize in Insurance Outsourcing, Accounting &
+              Bookkeeping, Data Annotation, Digital Marketing, and Business
+              Intelligence. Our goal is to improve operations, enhance control,
+              and support sustainable growth.
+            </p>
+            <div
+              class="bg-white count bordered p-3 position-relative"
+              style="
+                box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+                z-index: 9;
+              "
+            >
+              <div class="row text-center">
+                <div
+                  class="col-md-3 col-12 py-2 py-md-0 text-center text-start"
+                >
+                  <p class="t-primary fw-700 display-5 mb-0">
+                    <span
+                      class="counter"
+                      data-countto="24"
+                      data-duration="4000"
+                    ></span
+                    >x7
+                  </p>
+                  <p class="h5 mb-0">Availability</p>
+                </div>
+                <div
+                  class="col-md-3 col-12 py-2 py-md-0 text-center text-start"
+                >
+                  <p class="t-primary fw-700 display-5 mb-0">
+                    <span
+                      class="counter"
+                      data-countto="18"
+                      data-duration="4000"
+                    ></span
+                    >+
+                  </p>
+                  <p class="h5 mb-0">Years of experience</p>
+                </div>
+                <div
+                  class="col-md-3 col-12 py-2 py-md-0 text-center text-start"
+                >
+                  <p class="t-primary fw-700 display-5 mb-0">
+                    <span
+                      class="counter"
+                      data-countto="6"
+                      data-duration="4000"
+                    ></span>
+                  </p>
+                  <p class="h5 mb-0">Countries Served</p>
+                </div>
+                <div
+                  class="col-md-3 col-12 py-2 py-md-0 text-center text-start"
+                >
+                  <p class="t-primary fw-700 display-5 mb-0">
+                    <span
+                      class="counter"
+                      data-countto="1050"
+                      data-duration="4000"
+                    ></span
+                    >+
+                  </p>
+                  <p class="h5 mb-0">Employees</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pt-2 container">
+      <h4 class="font-48-30 text-black text-center fw-bolder">
+        Data Annotation <br /><span style="font-weight: 450 !important"
+          >Problems Solved with Precision</span
+        >
+      </h4>
+      <div class="accordion" id="arAccordion">
+        <div class="accordion-item py-4 bb-blue">
+          <h2 class="accordion-header" id="headingOne">
+            <button
+              class="accordion-button font-34-19 fw-500 text-primary"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseOne"
+            >
+              Inconsistent labeling tanks AI model accuracy
+            </button>
+          </h2>
+          <div
+            id="collapseOne"
+            class="accordion-collapse collapse show"
+            data-bs-parent="#arAccordion"
+          >
+            <div class="accordion-body">
+              <p class="font-22-16">
+                Our data annotation services follow strict QA workflows backed
+                by domain-trained annotators. With 3-layer reviews and defined
+                labeling protocols, we deliver 99%+ accuracy, critical for any
+                AI/ML project.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item py-4 bb-blue">
+          <h2 class="accordion-header" id="headingTwo">
+            <button
+              class="accordion-button font-34-19 fw-500 collapsed text-primary"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo"
+            >
+              In-house annotation drains time, budget, and bandwidth
+            </button>
+          </h2>
+          <div
+            id="collapseTwo"
+            class="accordion-collapse collapse"
+            data-bs-parent="#arAccordion"
+          >
+            <div class="accordion-body font-24-16">
+              <p class="font-24-16">
+                Why stretch your team thin? Our data annotation outsourcing
+                services give you expert-level annotation support without
+                overhead. You get scalability, speed, and precision, without
+                hiring a single resource.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item py-4 bb-blue">
+          <h2 class="accordion-header" id="headingThree">
+            <button
+              class="accordion-button font-34-19 fw-500 collapsed text-primary"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseThree"
+            >
+              Freelancer-based annotation poses serious security risks
+            </button>
+          </h2>
+          <div
+            id="collapseThree"
+            class="accordion-collapse collapse"
+            data-bs-parent="#arAccordion"
+          >
+            <div class="accordion-body font-24-16">
+              <p class="font-24-16">
+                Generic annotation services can expose your data. We operate in
+                secure environments, ISO 27001 certified, GDPR compliant, with
+                access controls and signed NDAs across the board.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item py-4 bb-blue">
+          <h2 class="accordion-header" id="headingFour">
+            <button
+              class="accordion-button font-34-19 fw-500 collapsed text-primary"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseFour"
+            >
+              Slow turnarounds delay model training cycles
+            </button>
+          </h2>
+          <div
+            id="collapseFour"
+            class="accordion-collapse collapse"
+            data-bs-parent="#arAccordion"
+          >
+            <div class="accordion-body font-24-16">
+              <p class="font-24-16">
+                Our AI annotation services are built for speed. Whether it’s
+                bounding boxes, semantic tagging, or video labeling, we deliver
+                in 24–72 hours, at volume. That’s data labeling services without
+                the wait.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item py-4">
+          <h2 class="accordion-header" id="headingFive">
+            <button
+              class="accordion-button font-34-19 fw-500 collapsed text-primary"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseFive"
+            >
+              Scaling annotation while maintaining quality is a constant
+              struggle
+            </button>
+          </h2>
+          <div
+            id="collapseFive"
+            class="accordion-collapse collapse"
+            data-bs-parent="#arAccordion"
+          >
+            <div class="accordion-body font-24-16">
+              <p class="font-24-16">
+                We’ve built annotation workflows that flex with your needs;
+                whether you're annotating 10K images or outsourcing 1.2M video
+                frames. Our video annotation outsourcing capabilities ensure
+                large-scale, high-accuracy delivery every time.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 container position-relative" id="Services">
+      <img
+        src="https://d1585q1wairh36.cloudfront.net/assets/LP/DM2/dotted-circle.png"
+        class="position-absolute d-none d-md-block"
+        style="width: 75px; right: -2.5rem; top: 3rem; aspect-ratio: 1"
+        loading="lazy"
+      />
+      <h4 class="font-48-30 text-black text-center minParra">
+        We Annotate. You Dominate.
+      </h4>
+      <p
+        class="font-24-16 text-black minParra fw-400"
+        style="width: min(650px, 90%)"
+      >
+        At FBSPL, we don’t treat annotation like a task; we treat it like a
+        craft. Here’s what we can help you with:
+      </p>
+      <div class="row d-none d-md-flex">
+        <div class="col-md-4">
+          <div
+            class="d-flex flex-column justify-content-center gap-1 gap-md-3 flex-wrap"
+            id="clickBtnWrapper"
+          >
+            <button
+              class="clickBtn font-28-20 active p-3"
+              id="textAnnotation"
+              onclick="showDiv(this)"
+            >
+              Text Annotation
+            </button>
+            <button
+              class="clickBtn font-28-20 p-3"
+              id="imageAnnotation"
+              onclick="showDiv(this)"
+            >
+              Image Annotation
+            </button>
+            <button
+              class="clickBtn font-28-20 p-3"
+              id="videoAnnotation"
+              onclick="showDiv(this)"
+            >
+              Video Annotation
+            </button>
+            <button
+              class="clickBtn font-28-20 p-3"
+              id="audioAnnotation"
+              onclick="showDiv(this)"
+            >
+              Audio Annotation
+            </button>
+            <button
+              class="clickBtn font-28-20 p-3"
+              id="SyntheticDataGeneration"
+              onclick="showDiv(this)"
+            >
+              Synthetic Data Generation
+            </button>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div class="clickBtnContainers">
+            <h5 class="t-primary font-36-24" id="annotHeading">
+              Text Annotation
+            </h5>
+            <p class="font-22-16 text-black" id="annotParra">
+              We help machines read between the lines. Our text annotation
+              solutions handle unstructured data with expert workflows that
+              deliver linguistic precision and relevance. From product reviews
+              to legal documents, we enable your models to process language with
+              depth.
+            </p>
+            <div class="row">
+              <div class="col-6">
+                <span class="fw-500 text-black font-28-20"
+                  >Key capabilities</span
+                >
+                <ul class="tickUL" id="annotUL">
+                  <li>Text categorization</li>
+                  <li>Metadata labeling</li>
+                  <li>Semantic annotation</li>
+                  <li>Phrase chunking</li>
+                  <li>Entity linking</li>
+                  <li>Linguistic annotation</li>
+                </ul>
+              </div>
+              <div class="col-6">
+                <img
+                  src="https://d1585q1wairh36.cloudfront.net/assets/DA-lp/Semantic annotation.png"
+                  class="img-fluid"
+                  id="annotImg"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="d-md-none">
+        <div class="accordion" id="annotationAccordion">
+          <!-- Text Annotation -->
+          <div class="accordion-item py-4 bb-blue">
+            <h2 class="accordion-header" id="headingText">
+              <button
+                class="accordion-button font-34-19 fw-500 text-primary"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseText"
+                aria-expanded="true"
+                aria-controls="collapseText"
+              >
+                Text Annotation
+              </button>
+            </h2>
+            <div
+              id="collapseText"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#annotationAccordion"
+            >
+              <div class="accordion-body font-24-16">
+                <p>
+                  We help machines read between the lines. Our text annotation
+                  solutions handle unstructured data with expert workflows that
+                  deliver linguistic precision and relevance. From product
+                  reviews to legal documents, we enable your models to process
+                  language with depth.
+                </p>
+                <p class="mt-3"><strong>Key capabilities:</strong></p>
+                <ul>
+                  <li>Text categorization</li>
+                  <li>Semantic annotation</li>
+                  <li>Entity linking</li>
+                  <li>Phrase chunking</li>
+                  <li>Metadata labeling</li>
+                  <li>Linguistic annotation</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Video Annotation -->
+          <div class="accordion-item py-4 bb-blue">
+            <h2 class="accordion-header" id="headingVideo">
+              <button
+                class="accordion-button font-34-19 fw-500 collapsed text-primary"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseVideo"
+                aria-expanded="false"
+                aria-controls="collapseVideo"
+              >
+                Video Annotation
+              </button>
+            </h2>
+            <div
+              id="collapseVideo"
+              class="accordion-collapse collapse"
+              data-bs-parent="#annotationAccordion"
+            >
+              <div class="accordion-body font-24-16">
+                <p>
+                  Teaching AI to understand motion? We’ve got you. Our video
+                  annotation outsourcing team labels frame-by-frame with
+                  consistency, context, and clarity. Whether you're working on
+                  autonomous tech or behavior recognition, we ensure
+                  pixel-perfect labeling.
+                </p>
+                <p class="mt-3"><strong>Key capabilities:</strong></p>
+                <ul>
+                  <li>2D/3D bounding boxes</li>
+                  <li>Polygon annotation</li>
+                  <li>Semantic segmentation</li>
+                  <li>Object detection</li>
+                  <li>Event tagging</li>
+                  <li>Pose estimation</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image Annotation -->
+          <div class="accordion-item py-4 bb-blue">
+            <h2 class="accordion-header" id="headingImage">
+              <button
+                class="accordion-button font-34-19 fw-500 collapsed text-primary"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseImage"
+                aria-expanded="false"
+                aria-controls="collapseImage"
+              >
+                Image Annotation
+              </button>
+            </h2>
+            <div
+              id="collapseImage"
+              class="accordion-collapse collapse"
+              data-bs-parent="#annotationAccordion"
+            >
+              <div class="accordion-body font-24-16">
+                <p>
+                  Visual data is everywhere, and we make it machine readable.
+                  Our image annotation services bring clarity to visuals,
+                  training AI to detect, identify, and react in real-time. From
+                  bounding boxes to skeletal tracking, we’ve done it all.
+                </p>
+                <p class="mt-3"><strong>Key capabilities:</strong></p>
+                <ul>
+                  <li>2D bounding boxes & 3D cuboids</li>
+                  <li>Polygon annotation</li>
+                  <li>Semantic segmentation</li>
+                  <li>Key point annotation</li>
+                  <li>Skeletal annotation</li>
+                  <li>Image classification</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Audio Annotation -->
+          <div class="accordion-item py-4 bb-blue">
+            <h2 class="accordion-header" id="headingAudio">
+              <button
+                class="accordion-button font-34-19 fw-500 collapsed text-primary"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseAudio"
+                aria-expanded="false"
+                aria-controls="collapseAudio"
+              >
+                Audio Annotation
+              </button>
+            </h2>
+            <div
+              id="collapseAudio"
+              class="accordion-collapse collapse"
+              data-bs-parent="#annotationAccordion"
+            >
+              <div class="accordion-body font-24-16">
+                <p>
+                  Machines need to listen better. We annotate audio with
+                  fine-grained metadata and label everything from voice patterns
+                  to emotion tones. Perfect for voice assistants, transcription
+                  AI, and multilingual audio processing.
+                </p>
+                <p class="mt-3"><strong>Key capabilities:</strong></p>
+                <ul>
+                  <li>Audio labeling & classification</li>
+                  <li>Speech-to-text transcription</li>
+                  <li>Sound event tracking</li>
+                  <li>Speech annotation</li>
+                  <li>Emotion recognition</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Synthetic Data Generation -->
+          <div class="accordion-item py-4">
+            <h2 class="accordion-header" id="headingSynthetic">
+              <button
+                class="accordion-button font-34-19 fw-500 collapsed text-primary"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseSynthetic"
+                aria-expanded="false"
+                aria-controls="collapseSynthetic"
+              >
+                Synthetic Data Generation
+              </button>
+            </h2>
+            <div
+              id="collapseSynthetic"
+              class="accordion-collapse collapse"
+              data-bs-parent="#annotationAccordion"
+            >
+              <div class="accordion-body font-24-16">
+                <p>
+                  Sometimes, the data you need doesn’t exist — yet. We generate
+                  high-quality synthetic datasets that mirror real-world data,
+                  helping you train models on rare scenarios, edge cases, or
+                  structured formats that are hard to collect.
+                </p>
+                <p class="mt-3"><strong>Key capabilities:</strong></p>
+                <ul>
+                  <li>Structured & unstructured synthetic data</li>
+                  <li>Industry-specific dataset generation</li>
+                  <li>Technical & tabular data creation</li>
+                  <li>QA-verified synthetic sets</li>
+                  <li>Generative methodologies for AI model training</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 position-relative" style="background-color: #fcfcff">
+      <img
+        src="https://d1585q1wairh36.cloudfront.net/assets/LP/DM2/dotted-circle.png"
+        class="position-absolute d-none d-md-block"
+        style="width: 75px; left: 1rem; top: 3rem; aspect-ratio: 1"
+        loading="lazy"
+      />
+      <div class="container">
+        <h3 class="font-48-30 text-black fw-400 mb-3 text-center">
+          Our
+          <span style="font-weight: 700 !important">Annotation</span>
+          Workflow
+        </h3>
+        <p
+          class="font-24-16 text-black minParra fw-400"
+          style="width: min(650px, 90%)"
+        >
+          Every dataset, every label; triple-checked, every time. Here’s how we
+          deliver reliable data annotation services:
+        </p>
+        <div class="d-flex scrollslider">
+          <div class="card p-3 text-center BlueBorder">
+            <img
+              src="https://d1585q1wairh36.cloudfront.net/assets/LP/DA/Group 131537.svg"
+              width="80"
+              class="mx-auto"
+            />
+            <h3 class="t-primary font-28-20 fw-700 my-3">
+              Requirement Scoping
+            </h3>
+            <p class="fs-18 text-black">
+              Align on data types, formats, tools, and KPIs
+            </p>
+          </div>
+          <div class="card p-3 text-center BlueBorder">
+            <img
+              src="https://d1585q1wairh36.cloudfront.net/assets/LP/DA/Group 131537.svg"
+              width="80"
+              class="mx-auto"
+            />
+            <h3 class="t-primary font-28-20 fw-700 my-3">Pilot Project</h3>
+            <p class="fs-18 text-black">
+              We annotate a sample set with your review
+            </p>
+          </div>
+          <div class="card p-3 text-center BlueBorder">
+            <img
+              src="https://d1585q1wairh36.cloudfront.net/assets/LP/DA/Group 131537.svg"
+              width="80"
+              class="mx-auto"
+            />
+            <h3 class="t-primary font-28-20 fw-700 my-3">
+              Full-Scale Annotation
+            </h3>
+            <p class="fs-18 text-black">Using our trained workforce & tools</p>
+          </div>
+          <div class="card p-3 text-center BlueBorder">
+            <img
+              src="https://d1585q1wairh36.cloudfront.net/assets/LP/DA/Group 131537.svg"
+              width="80"
+              class="mx-auto"
+            />
+            <h3 class="t-primary font-28-20 fw-700 my-3">QA & Validation</h3>
+            <p class="fs-18 text-black">Multi-layered reviews with analytics</p>
+          </div>
+          <div class="card p-3 text-center BlueBorder">
+            <img
+              src="https://d1585q1wairh36.cloudfront.net/assets/LP/DA/Group 131537.svg"
+              width="80"
+              class="mx-auto"
+            />
+            <h3 class="t-primary font-28-20 fw-700 my-3">
+              Data Delivery & Feedback Loop
+            </h3>
+            <p class="fs-18 text-black">
+              Format-ready data plus retraining support
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-gradient position-relative">
+      <div class="container text-white text-center">
+        <h3 class="font-Big fw-400 mb-3">
+          Ready for
+          <span class="fw-bold">clean, accurate, and scalable annotation</span>
+          for your models to perform better, faster, and smarter.
+        </h3>
+        <a href="#Getintouch">
+          <button class="whiteBtn font-24-16 fw-bolder mt-4 fw-bolder p-3">
+            Schedule a 15 mins free consultation
+            <img
+              src="https://d1585q1wairh36.cloudfront.net/assets/LP/BCTA.png"
+              width="30"
+              class="ms-3"
+            />
+          </button>
+        </a>
+      </div>
+      <img
+        src="https://d1585q1wairh36.cloudfront.net/assets/Icon/white-snake-vector.svg"
+        class="position-absolute d-none d-md-block"
+        style="left: 1rem; top: 1rem; width: 6rem"
+      /><img
+        src="https://d1585q1wairh36.cloudfront.net/assets/LP/AB/white-square.png"
+        class="position-absolute d-none d-sm-block"
+        style="bottom: 7%; right: 4%; aspect-ratio: 1; width: 100px"
+      />
+    </section>
+    <div class="wr">
+      <section class="annot-section">
+        <div class="container">
+          <div class="text-content">
+            <h4 class="text-black font-48-30 mb-4" style="max-width: 630px">
+              Where others fall short, we help you get ahead.
+            </h4>
+            <p class="font-22-16">
+              We don’t rely on gig workers or unchecked crowdsourcing. Our data
+              annotators are:
+            </p>
+            <ul class="tickUL mt-3">
+              <li>Trained on industry-specific data protocols...</li>
+              <li>Fluent in 15+ domain-specific vocabularies</li>
+              <li>Skilled in complex tools like CVAT, etc.</li>
+              <li>Continuously upskilled with QA feedback</li>
+              <li>Working in ISO 27001-certified environments</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+    <section class="">
+      <div class="container">
+        <h3 class="font-48-30 text-black fw-bolder mb-3 text-center">
+          Intelligent tools
+          <span style="font-weight: 450 !important"> that drive results</span>
+        </h3>
+        <div class="row justify-content-center">
+          <div class="col-6 col-md-2 text-center mt-3">
+            <img
+              src="https://d1585q1wairh36.cloudfront.net/assets/LP/DA/super.png"
+              loading="lazy"
+              class="img-fluid"
+            />
+          </div>
+          <div class="col-6 col-md-2 text-center mt-3">
+            <img
+              src="https://d1585q1wairh36.cloudfront.net/assets/LP/DA/CVAT.png"
+              loading="lazy"
+              class="img-fluid"
+            />
+          </div>
+          <div class="col-6 col-md-2 text-center mt-3">
+            <img
+              src="https://d1585q1wairh36.cloudfront.net/assets/LP/DA/nitro.png"
+              loading="lazy"
+              class="img-fluid"
+            />
+          </div>
+          <div class="col-6 col-md-2 text-center mt-3">
+            <img
+              src="https://d1585q1wairh36.cloudfront.net/assets/LP/DA/abode.png"
+              loading="lazy"
+              class="img-fluid"
+            />
+          </div>
+          <div class="col-6 col-md-2 text-center mt-3">
+            <img
+              src="https://d1585q1wairh36.cloudfront.net/assets/LP/DA/labelme.png"
+              loading="lazy"
+              class="img-fluid"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5" id="why-us">
+      <div class="container">
+        <h3 class="font-48-30 text-black fw-700 mb-3 text-center">
+          <span style="font-weight: 450 !important">Why we are</span>
+          different from others
+        </h3>
+      </div>
+      <div
+        style="
+          background: url('	https://d1585q1wairh36.cloudfront.net/assets/LP/DA/Group 131543.png');
+          background-position: center;
+          background-size: cover;
+          background-repeat: no-repeat;
+          max-width: 1530px;
+          margin-inline: auto;
+        "
+        class=""
+      >
+        <div class="container">
+          <div class="d-none d-md-flex" style="gap: 6.3rem !important">
+            <div class="col-6">
+              <div class="my-4">
+                <div
+                  class="bg-secondary-70 t-primary fw-700 font-34-19 p-3"
+                  style="border-radius: 20px; display: inline-block"
+                >
+                  What FBSPL Does
+                </div>
+                <ul class="tickUL white mt-3" style="width: 80%">
+                  <li class="text-white">
+                    We build custom annotation workflows tailored to your tools,
+                    data, and models
+                  </li>
+                  <li class="text-white">
+                    We run real-time, 3-stage QA before data ever reaches your
+                    model
+                  </li>
+                  <li class="text-white">
+                    We can deliver over a million annotation within weeks,
+                    without sacrificing accuracy
+                  </li>
+                  <li class="text-white">
+                    You get full transparency, progress, QA metrics, and
+                    task-level feedback
+                  </li>
+                  <li class="text-white">
+                    We compete on outcomes, precision, and reliability that
+                    directly impact your AI
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="my-4">
+                <div
+                  class="bg-primary text-white fw-700 font-34-19 p-3"
+                  style="border-radius: 20px; display: inline-block"
+                >
+                  What Others Do
+                </div>
+                <ul class="tickUL mt-3">
+                  <li class="t-primary mb-4">
+                    Offer one-size-fits-all services
+                  </li>
+                  <li class="t-primary mb-4">
+                    Delay quality checks until post-delivery
+                  </li>
+                  <li class="t-primary mb-4">Struggle to scale with speed</li>
+                  <li class="t-primary mb-4">Hide behind vague updates</li>
+                  <li class="t-primary mb-4">Compete on cost only</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="d-md-none">
+        <div class="bg-secondary p-3">
+          <div class="d-flex">
+            <span
+              class="bg-primary text-white fw-700 fs-22 p-2 mx-auto"
+              style="border-radius: 10px"
+            >
+              What FBSPL Does
+            </span>
+          </div>
+          <ul class="tickUL mt-3">
+            <li class="t-primary">
+              We build custom annotation workflows tailored to your tools, data,
+              and models
+            </li>
+            <li class="t-primary">
+              We run real-time, 3-stage QA before data ever reaches your model
+            </li>
+            <li class="t-primary">
+              We can deliver over a million annotation within weeks, without
+              sacrificing accuracy
+            </li>
+            <li class="t-primary">
+              You get full transparency, progress, QA metrics, and task-level
+              feedback
+            </li>
+            <li class="t-primary">
+              We compete on outcomes, precision, and reliability that directly
+              impact your AI
+            </li>
+          </ul>
+        </div>
+        <div class="bg-primary p-3">
+          <div class="d-flex">
+            <span
+              class="bg-secondary-70 t-primary fw-700 fs-22 p-2 mx-auto"
+              style="border-radius: 10px"
+            >
+              What Others Do
+            </span>
+          </div>
+          <ul class="tickUL white mt-3">
+            <li class="text-white">Offer one-size-fits-all services</li>
+            <li class="text-white">Delay quality checks until post-delivery</li>
+            <li class="text-white">Struggle to scale with speed</li>
+            <li class="text-white">Hide behind vague updates</li>
+            <li class="text-white">Compete on cost only</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container py-3">
+        <h3 class="font-48-30 text-black fw-bold mb-3 text-center">
+          Trusted <span style="font-weight: 600 !important">Globally</span>
+        </h3>
+        <div class="">
+          <div class="trusted-slider-logo">
+            <div class="trusted-slide-track">
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="Top Rated"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/Top_Rated.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="ISO 27001"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/ISO_27001.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="ISO 9001:2015"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/iso_9001.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="Top Developers"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/Developers.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="Coastal pacific"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/TDA.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="Cluteh"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/Cluteh.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="ISO 27001"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/ISO_27001.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="ISO 9001:2015"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/iso_9001.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="Top Developers"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/Developers.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="TDA"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/TDA.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="Cluteh"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/Cluteh.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="ISO 27001"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/ISO_27001.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="ISO 9001:2015"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/iso_9001.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="Top Developers"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/Developers.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="TDA"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/TDA.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="Cluteh"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/Cluteh.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="ISO 27001"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/ISO_27001.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="ISO 9001:2015"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/iso_9001.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="Top Developers"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/Developers.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="TDA"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/TDA.svg"
+                />
+              </div>
+              <div class="trust-slide">
+                <img
+                  class="img-fluid"
+                  alt="Cluteh"
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/Cluteh.svg"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="position-relative"
+      style="background-color: #fbfbff"
+      id="Getintouch"
+    >
+      <div class="container py-5 align-content-center">
+        <div class="text-center">
+          <h3 class="font-36-24 text-black fw-450 mb-3">
+            Contact us today for a
+            <span class="fw-bolder">free consultation</span>
+          </h3>
+        </div>
+        <div class="book_meeting_form">
+          <form id="footerForm">
+            <div class="row">
+              <div class="col-md-6 col-12 px-4">
+                <input
+                  type="text"
+                  class="form-control book_meeting_input"
+                  placeholder="Full Name*"
+                  name="firstname"
+                  required=""
+                  title="Only letters and spaces are allowed."
+                  oninput="validateInput(this)"
+                />
+              </div>
+              <div class="col-md-6 col-12 px-4">
+                <input
+                  type="email"
+                  class="form-control book_meeting_input"
+                  placeholder="Email Address*"
+                  name="email"
+                  required=""
+                />
+              </div>
+              <div class="col-md-6 col-12 px-4">
+                <input
+                  type="tel"
+                  class="form-control book_meeting_input"
+                  placeholder="Phone*"
+                  name="phone"
+                  required
+                  oninput="this.value = this.value.replace(/[^0-9]/g, '');"
+                />
+              </div>
+              <div class="col-md-6 col-12 px-4">
+                <input
+                  type="text"
+                  class="form-control book_meeting_input"
+                  placeholder="Country*"
+                  name="country"
+                  required
+                  oninput="validateInput(this)"
+                />
+              </div>
+              <div class="col-12 px-4">
+                <input
+                  type="text"
+                  class="form-control book_meeting_input"
+                  placeholder="Website Url*"
+                  name="website"
+                  required=""
+                  title="Please enter a valid URL (e.g., https://example.com)"
+                />
+              </div>
+              <div class="col-12 px-4">
+                <h6 class="mb-2 fw-400">What Services Are You Looking For?</h6>
+                <div class="row px-3">
+                  <div class="form-check mb-1 col-md-4">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      value=""
+                      id="payableManagementF"
+                    />
+                    <label class="form-check-label" for="payableManagementF">
+                      Text Annotation
+                    </label>
+                  </div>
+                  <div class="form-check mb-1 col-md-4">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      value=""
+                      id="receivableManagementF"
+                    />
+                    <label class="form-check-label" for="receivableManagementF">
+                      Audio Annotation
+                    </label>
+                  </div>
+                  <div class="form-check mb-1 col-md-4">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      value=""
+                      id="financialReportingF"
+                    />
+                    <label class="form-check-label" for="financialReportingF">
+                      Video Annotation
+                    </label>
+                  </div>
+                  <div class="form-check mb-1 col-md-4">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      value=""
+                      id="payrollProcessingF"
+                    />
+                    <label class="form-check-label" for="payrollProcessingF">
+                      Synthetic Data Generation
+                    </label>
+                  </div>
+                  <div class="form-check mb-1 col-md-4">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      value=""
+                      id="reconciliationF"
+                    />
+                    <label class="form-check-label" for="reconciliationF">
+                      Image Annotation
+                    </label>
+                  </div>
+                  <div class="form-check mb-1 col-md-4">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      value=""
+                      id="OtherF"
+                      onclick="showOtherServicesFooter(this)"
+                    />
+                    <label class="form-check-label" for="OtherF">
+                      Others
+                    </label>
+                  </div>
+                </div>
+                <h6 id="checkboxErrorF" class="text-danger mb-0 d-none fs-14">
+                  Please select at least one service.
+                </h6>
+              </div>
+              <div
+                class="col-md-12 px-4 col-12"
+                id="other_service_footer"
+              ></div>
+              <div class="col-12 px-4">
+                <input
+                  type="text"
+                  class="form-control book_meeting_input"
+                  placeholder="Share your requirement"
+                  name="share_your_requirement"
+                  oninput="validateInput(this)"
+                />
+              </div>
+            </div>
+            <div class="d-flex mt-4 justify-content-center">
+              <a href="#Getintouch">
+                <button class="blueBtn" type="submit">
+                  Schedule a Free Consultation
+                  <img
+                    src="https://d1585q1wairh36.cloudfront.net/assets/LP/WCTA.png"
+                    width="30"
+                    class="ms-3"
+                  /></button
+              ></a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container py-5">
+        <div class="d-sm-flex d-block justify-content-between">
+          <a href="tel:+12409790061">
+            <div class="d-flex pb-4">
+              <span class="align-self-center"
+                ><img
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/phone-call.svg"
+                  alt="UNITED STATES"
+                  width="50"
+              /></span>
+              <div class="font-20">
+                <h4 class="text-primary bold font-28-20 fw-500">
+                  UNITED STATES
+                </h4>
+                <span class="text-light font-28-20 call_btn_outsourcing"
+                  >+1-240-979-0061</span
+                >
+              </div>
+            </div>
+          </a>
+
+          <a href="tel:+12409790061">
+            <div class="d-flex pb-4">
+              <span class="align-self-center"
+                ><img
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/phone-call.svg"
+                  alt="CANADA"
+                  width="50"
+              /></span>
+              <div class="font-20">
+                <h4 class="text-primary bold font-28-20 fw-500">CANADA</h4>
+                <span class="text-light font-28-20 call_btn_outsourcing"
+                  >+1-240-979-0061</span
+                >
+              </div>
+            </div>
+          </a>
+          <div class="d-sm-flex d-block pb-4">
+            <div>
+              <h4 class="font-20 text-primary font-28-20 fw-500">FOLLOW</h4>
+              <div class="d-flex flex-wrap">
+                <div>
+                  <a
+                    href="https://www.facebook.com/FBSPLTeam"
+                    target="_blank"
+                    title="Facebook"
+                    rel="nofollow"
+                    class="footerLink"
+                    ><img
+                      alt="facebook"
+                      class="logo upTranslate me-3"
+                      src="https://d1585q1wairh36.cloudfront.net/assets/Icon/facebook.svg"
+                  /></a>
+                </div>
+                <div>
+                  <a
+                    href="https://twitter.com/FBSPLTeam"
+                    target="_blank"
+                    title="Twitter"
+                    class="footerLink"
+                    ><img
+                      alt="twitter"
+                      class="logo upTranslate me-3"
+                      src="https://d1585q1wairh36.cloudfront.net/assets/Icon/twitter.svg"
+                  /></a>
+                </div>
+                <div>
+                  <a
+                    href="https://www.youtube.com/@FBSPLTeam"
+                    target="_blank"
+                    title="Youtube"
+                    rel="nofollow"
+                    class="footerLink"
+                    ><img
+                      alt="youtube"
+                      class="logo upTranslate me-3"
+                      src="https://d1585q1wairh36.cloudfront.net/assets/Icon/youtube.svg"
+                  /></a>
+                </div>
+                <div>
+                  <a
+                    href="https://www.instagram.com/fbsplteam/"
+                    target="_blank"
+                    title="Instagram"
+                    rel="nofollow"
+                    class="footerLink"
+                    ><img
+                      alt="instagram"
+                      class="logo upTranslate me-3"
+                      src="https://d1585q1wairh36.cloudfront.net/assets/Icon/instagram.svg"
+                  /></a>
+                </div>
+                <div>
+                  <a
+                    href="https://www.linkedin.com/company/fbsplteam"
+                    target="_blank"
+                    title="LinkedIn"
+                    rel="nofollow"
+                    class="footerLink"
+                    ><img
+                      alt="linkedin"
+                      class="logo upTranslate me-3"
+                      src="https://d1585q1wairh36.cloudfront.net/assets/Icon/linkedin.svg"
+                  /></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="">
+      <div class="bg-secondary-70 py-3">
+        <div class="container">
+          <div class="text-primary text-center">
+            <div class="fs-16">
+              © <span id="year"></span> All Rights Reserved - Fusion Business
+              Solutions (P) Limited
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script
+    charset="utf-8"
+    type="text/javascript"
+    src="//js.hsforms.net/forms/embed/v2.js"
+  ></script>
+  <script>
+    let caseStudyUrl = "";
+    document.addEventListener("DOMContentLoaded", function () {
+      document
+        .getElementById("footerForm")
+        .addEventListener("submit", validateForm);
+
+      document
+        .getElementById("bannerForm")
+        .addEventListener("submit", validateForm);
+    });
+
+    function showFullForm() {
+      const emailInput = document.getElementById("topMail");
+      emailInput.classList.add("col-md-6");
+      Array.from(document.querySelectorAll("#bannerForm>.row>div")).forEach(
+        (e) => {
+          if (e.id !== "topMail") e.classList.remove("d-none");
+        }
+      );
+    }
+
+    function showOtherServicesFooter(selectElement) {
+      const otherServicesDiv = document.getElementById("other_service_footer");
+      if (selectElement.checked === true) {
+        if (!document.getElementById("other_service_inputfooter")) {
+          const inputField = document.createElement("input");
+          inputField.type = "text";
+          inputField.className = "form-control book_meeting_input";
+          inputField.placeholder = "Other Services*";
+          inputField.name = "data_annotation_specific_service";
+          inputField.setAttribute("required", true);
+          inputField.id = "other_service_inputfooter";
+          inputField.oninput = function () {
+            validateInput(this);
+          };
+          otherServicesDiv.appendChild(inputField);
+        } else {
+          const inputField = document.getElementById(
+            "other_service_inputfooter"
+          );
+          if (inputField) {
+            otherServicesDiv.removeChild(inputField);
+          }
+        }
+      } else {
+        const inputField = document.getElementById("other_service_inputfooter");
+        if (inputField) {
+          otherServicesDiv.removeChild(inputField);
+        }
+      }
+    }
+    function showOtherServicesBanner(selectElement) {
+      const otherServicesDiv = document.getElementById("other_services");
+      if (selectElement.checked === true) {
+        if (!document.getElementById("other_service_input")) {
+          const inputField = document.createElement("input");
+          inputField.type = "text";
+          inputField.className = "form-control book_meeting_input";
+          inputField.placeholder = "Other Services*";
+          inputField.name = "data_annotation_specific_service";
+          inputField.setAttribute("required", true);
+          inputField.id = "other_service_input";
+          inputField.oninput = function () {
+            validateInput(this);
+          };
+          otherServicesDiv.appendChild(inputField);
+        }
+      } else {
+        const inputField = document.getElementById("other_service_input");
+        if (inputField) {
+          otherServicesDiv.removeChild(inputField);
+        }
+      }
+    }
+
+    function validateInput(input) {
+      const value = input.value;
+      const regex = /^[A-Za-z\s]*$/; // Only letters and spaces
+
+      if (!regex.test(value)) {
+        // If the value does not match the regex, remove the last character
+        input.value = value.slice(0, -1);
+      }
+    }
+
+    function validateCheckboxes(e) {
+      if (e.id == "bannerForm") {
+        return true;
+      }
+      const checkboxes = e.querySelectorAll(".form-check-input");
+      let errorMsg;
+
+      if (e.id === "footerForm") {
+        errorMsg = document.getElementById("checkboxErrorF");
+      } else {
+        errorMsg = document.getElementById("checkboxError");
+      }
+
+      let isChecked = false;
+      checkboxes.forEach((checkbox) => {
+        if (checkbox.checked) {
+          isChecked = true;
+        }
+      });
+
+      if (!isChecked) {
+        errorMsg.classList.remove("d-none"); // Show error message
+        return false; // Very important: STOP further action
+      } else {
+        errorMsg.classList.add("d-none"); // Hide error if selection is valid
+        return true;
+      }
+    }
+
+    function validateForm(event) {
+      event.preventDefault();
+      const form = event.target;
+      const isCheckboxValid = validateCheckboxes(form);
+      if (!isCheckboxValid) {
+        // If checkbox validation failed, STOP here
+        return;
+      }
+      const specificService = getSelectedServices();
+
+      const otherServices =
+        form.elements["data_annotation_specific_service"] == undefined
+          ? ""
+          : form.elements["data_annotation_specific_service"].value;
+
+      debugger;
+      const formData = {
+        firstname: form.elements["firstname"].value,
+        phone: form.elements["phone"].value,
+        email: form.elements["email"].value,
+        website: form.elements["website"].value,
+        country: form.elements["country"].value,
+        data_annotation_service: specificService,
+        data_annotation_specific_service: otherServices,
+        country: form.elements["country"].value,
+        share_your_requirement: form.elements["share_your_requirement"].value,
+      };
+
+      const formId = "e570532e-a246-4397-a595-7bea5919c03b";
+      fetch(
+        `https://api.hsforms.com/submissions/v3/integration/submit/23620181/${formId}`,
+        {
+          method: "POST",
+          body: JSON.stringify({
+            fields: [
+              { name: "firstname", value: formData.firstname },
+              { name: "email", value: formData.email },
+              { name: "phone", value: formData.phone },
+              { name: "website", value: formData.website },
+              { name: "country", value: formData.country },
+              {
+                name: "data_annotation_service",
+                value: formData.data_annotation_service,
+              },
+              {
+                name: "data_annotation_specific_service",
+                value: formData.data_annotation_specific_service,
+              },
+              {
+                name: "share_your_requirement",
+                value: formData.share_your_requirement,
+              },
+            ],
+          }),
+          headers: {
+            "Content-Type": "application/json",
+          },
+        }
+      )
+        .then((response) => {
+          if (response.ok) {
+            form.reset();
+            console.log("Form submitted successfully:", response);
+            window.location.href =
+              "https://www.fbspl.com/insurance-outsourcing-experts-lp-2025/thank-you.html";
+          } else {
+            console.error("Error submitting form:", response);
+            alert("Error submitting form. Please try again.");
+          }
+        })
+        .catch((error) => {
+          console.error("Error submitting form:", error);
+          alert("Error submitting form. Please try again.");
+        });
+    }
+
+    function animateCounter($element) {
+      var countTo = $element.attr("data-countto");
+      var countDuration = parseInt($element.attr("data-duration"));
+
+      $({ counter: $element.text() }).animate(
+        {
+          counter: countTo,
+        },
+        {
+          duration: countDuration,
+          easing: "linear",
+          step: function () {
+            $element.text(
+              Math.floor(this.counter).toLocaleString().replaceAll(",", "")
+            );
+          },
+          complete: function () {
+            $element.text(this.counter.toLocaleString().replaceAll(",", ""));
+          },
+        }
+      );
+    }
+
+    const observer = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const $counter = $(entry.target);
+
+            if (!$counter.hasClass("animated")) {
+              animateCounter($counter);
+              $counter.addClass("animated"); // Mark as animated
+            }
+          }
+        });
+      },
+      {
+        threshold: 0.5,
+      }
+    );
+
+    // Observe each counter element
+    $(".counter").each(function () {
+      observer.observe(this);
+    });
+
+    function getSelectedServices() {
+      const selectedServices = [];
+
+      document
+        .querySelectorAll(".form-check-input:checked")
+        .forEach((checkbox) => {
+          const label = document.querySelector(`label[for="${checkbox.id}"]`);
+          if (label) {
+            selectedServices.push(label.innerText.trim());
+          }
+        });
+      if (selectedServices.length >= 1) {
+        return selectedServices.join("; ");
+      } else {
+        return "";
+      }
+    }
+
+    function closeNavbar() {
+      const navbarCollapse = document.getElementById("navbarSupportedContent");
+      const bsCollapse = new bootstrap.Collapse(navbarCollapse, {
+        toggle: false,
+      });
+      bsCollapse.hide();
+    }
+
+    (function setYear() {
+      document.getElementById("year").textContent = new Date().getFullYear();
+    })();
+    function showDiv(button) {
+      // Remove active from all buttons
+      Array.from(document.getElementById("clickBtnWrapper").children).forEach(
+        (el) => el.classList.remove("active")
+      );
+      button.classList.add("active");
+
+      // Data map
+      const dataMap = {
+        textAnnotation: {
+          heading: "Text Annotation",
+          paragraph:
+            "We help machines read between the lines. Our text annotation solutions handle unstructured data with expert workflows that deliver linguistic precision and relevance. From product reviews to legal documents, we enable your models to process language with depth.",
+          capabilities: [
+            "Text categorization",
+            "Semantic annotation",
+            "Entity linking",
+            "Phrase chunking",
+            "Metadata labeling",
+            "Linguistic annotation",
+          ],
+          image:
+            "https://d1585q1wairh36.cloudfront.net/assets/DA-lp/Semantic annotation.png",
+        },
+        videoAnnotation: {
+          heading: "Video Annotation",
+          paragraph:
+            "Teaching AI to understand motion? We’ve got you. Our video annotation outsourcing team labels frame-by-frame with consistency, context, and clarity. Whether you're working on autonomous tech or behavior recognition, we ensure pixel-perfect labeling.",
+          capabilities: [
+            "2D/3D bounding boxes",
+            "Polygon annotation",
+            "Semantic segmentation",
+            "Object detection",
+            "Event tagging",
+            "Pose estimation",
+          ],
+          image:
+            "https://d1585q1wairh36.cloudfront.net/assets/DA-lp/Object detection.png",
+        },
+        imageAnnotation: {
+          heading: "Image Annotation",
+          paragraph:
+            "Visual data is everywhere, and we make it machine readable. Our image annotation services bring clarity to visuals, training AI to detect, identify, and react in real-time. From bounding boxes to skeletal tracking, we’ve done it all.",
+          capabilities: [
+            "2D bounding boxes & 3D cuboids",
+            "Polygon annotation",
+            "Semantic segmentation",
+            "Key point annotation",
+            "Skeletal annotation",
+            "Image classification",
+          ],
+          image:
+            "https://d1585q1wairh36.cloudfront.net/assets/DA-lp/Polygons.png",
+        },
+        audioAnnotation: {
+          heading: "Audio Annotation",
+          paragraph:
+            "Machines need to listen better. We annotate audio with fine-grained metadata and label everything from voice patterns to emotion tones. Perfect for voice assistants, transcription AI, and multilingual audio processing.",
+          capabilities: [
+            "Audio labeling & classification",
+            "Speech-to-text transcription",
+            "Sound event tracking",
+            "Speech annotation",
+            "Emotion recognition",
+          ],
+          image:
+            "https://d1585q1wairh36.cloudfront.net/assets/DA-lp/Sound annotation.png",
+        },
+        SyntheticDataGeneration: {
+          heading: "Synthetic Data Generation",
+          paragraph:
+            "Sometimes, the data you need doesn’t exist; yet. We generate high-quality synthetic datasets that mirror real-world data, helping you train models on rare scenarios, edge cases, or structured formats that are hard to collect.",
+          capabilities: [
+            "Structured & unstructured synthetic data",
+            "Industry-specific dataset generation",
+            "Technical & tabular data creation",
+            "QA-verified synthetic sets",
+            "Generative methodologies for AI model training",
+          ],
+          image:
+            "https://d1585q1wairh36.cloudfront.net/assets/DA-lp/Generative Methodologies.png",
+        },
+      };
+
+      const selectedData = dataMap[button.id];
+
+      // Update DOM
+      document.getElementById("annotHeading").innerText = selectedData.heading;
+      document.getElementById("annotParra").innerText = selectedData.paragraph;
+
+      // Rebuild list
+      const ul = document.getElementById("annotUL");
+      ul.innerHTML = ""; // Clear old list
+      selectedData.capabilities.forEach((cap) => {
+        const li = document.createElement("li");
+        li.textContent = cap;
+        ul.appendChild(li);
+      });
+
+      document.getElementById("annotImg").src = selectedData.image;
+    }
+    (function () {
+      const sliders = document.querySelectorAll(".scrollslider");
+
+      sliders.forEach((slider) => {
+        let isDown = false;
+        let startX, scrollLeft;
+        slider.addEventListener("dragstart", (e) => e.preventDefault());
+        slider.addEventListener("mousedown", (e) => {
+          isDown = true;
+          slider.classList.add("active");
+          startX = e.pageX - slider.offsetLeft;
+          scrollLeft = slider.scrollLeft;
+        });
+        slider.addEventListener("mouseleave", () => {
+          isDown = false;
+          slider.classList.remove("active");
+        });
+        slider.addEventListener("mouseup", () => {
+          isDown = false;
+          slider.classList.remove("active");
+        });
+        slider.addEventListener("mousemove", (e) => {
+          if (!isDown) return;
+          e.preventDefault();
+          const x = e.pageX - slider.offsetLeft;
+          const walk = (x - startX) * 1;
+          slider.scrollLeft = scrollLeft - walk;
+        });
+
+        slider.addEventListener("touchstart", (e) => {
+          isDown = true;
+          startX = e.touches[0].pageX - slider.offsetLeft;
+          scrollLeft = slider.scrollLeft;
+        });
+        slider.addEventListener("touchend", () => {
+          isDown = false;
+        });
+        slider.addEventListener("touchmove", (e) => {
+          if (!isDown) return;
+          const x = e.touches[0].pageX - slider.offsetLeft;
+          const walk = (x - startX) * 1;
+          slider.scrollLeft = scrollLeft - walk;
+        });
+        const slideWidth = slider.firstElementChild
+          ? slider.firstElementChild.getBoundingClientRect().width + 20
+          : slider.clientWidth;
+
+        let autoPlay = setInterval(() => {
+          if (
+            slider.scrollLeft + slider.clientWidth >=
+            slider.scrollWidth - 1
+          ) {
+            slider.scrollTo({ left: 0, behavior: "smooth" });
+          } else {
+            slider.scrollBy({ left: slideWidth, behavior: "smooth" });
+          }
+        }, 5000);
+        slider.addEventListener("mouseenter", () => clearInterval(autoPlay));
+        slider.addEventListener("mouseleave", () => {
+          autoPlay = setInterval(() => {
+            if (
+              slider.scrollLeft + slider.clientWidth >=
+              slider.scrollWidth - 1
+            ) {
+              slider.scrollTo({ left: 0, behavior: "smooth" });
+            } else {
+              slider.scrollBy({ left: slideWidth, behavior: "smooth" });
+            }
+          }, 7000);
+        });
+      });
+    })();
+  </script>
+</html>

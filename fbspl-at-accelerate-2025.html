@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FBSPL at Accelerate 2025, Powered by NetVU</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://d2x053sc4cmboc.cloudfront.net/LP/event-applied-net-expo-2024/new-font-style.css"
+    />
+    <meta
+      property="og:image"
+      content="https://www.fbspl.com/assets/Logo/Logo.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="https://fbspl.com/assets/favicon/apple-icon-180x180.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="https://fbspl.com/assets/favicon/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="https://fbspl.com/assets/favicon/favicon-16x16.png"
+    />
+    <link rel="stylesheet" href="https://use.typekit.net/gpj3qcl.css" />
+    <link
+      rel="stylesheet"
+      href="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/insurance-bpo-service-newlp-style.css"
+    />
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+          "gtm.start": new Date().getTime(),
+          event: "gtm.js",
+        });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-NLW7BR4R");
+    </script>
+    <style>
+      :root {
+        --primary: #022cee;
+        --bs-primary-rgb: #022cee;
+        --bs-link-hover-color: #022cee;
+        --secondary: #e4e4ff;
+        --tertiary: #f1f1ff;
+        --black: #000;
+        --color: #3e414b;
+        --bs-body-color: #3e414b;
+        --bs-heading-color: #3e414b;
+        --orange: #fc921f;
+        --bs-navbar-toggler-icon: url("https://d1585q1wairh36.cloudfront.net/assets/Icon/navBtn.svg");
+        --white: #ffffff;
+        --accordion-btn-icon-close: url("https://d1585q1wairh36.cloudfront.net/assets/Icon/Accord-close.svg");
+        --accordion-btn-icon: url("https://d1585q1wairh36.cloudfront.net/assets/Icon/Accord-open.svg");
+        --bs-accordion-body-padding-y: 0rem;
+        --bg-70: #e8e8ff;
+        --bg-50: #e4e4ff80;
+        --bg-30: #e4e4ff4d;
+        --bg-20: #e4e4ff33;
+        --bg-10: #e4e4ff1a;
+      }
+      .body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: var(--bg-50) !important;
+        height: 100vh;
+      }
+      .form-wrapper {
+        border: 0px none;
+        border-radius: 10px;
+        background-color: var(--white);
+        padding: 45px 25px;
+        text-align: center;
+        max-width: 500px;
+      }
+      .btncta {
+        &:hover {
+          color: var(--white);
+        }
+        color: var(--white);
+      }
+    </style>
+  </head>
+  <body class="body">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-NLW7BR4R"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <div class="form-wrapper mx-2">
+      <img
+        src="https://d1585q1wairh36.cloudfront.net/assets/Logo/Logo.svg"
+        width="185px"
+      />
+      <!-- <h2 class="my-3">Welcome to FBSPL</h2> -->
+      <h3 class="my-3 fw-normal">
+        You’re just one step away from expert support to modernize your agency
+        operations!
+      </h3>
+      <form id="bannerForm" class="mt-3 text-start" onsubmit="validateForm">
+        <label for="name" class="fw-500 mb-1">Name</label>
+        <input
+          type="text"
+          id="name"
+          class="form-control book_meeting_input mb-3"
+          placeholder="Enter your name"
+          name="firstname"
+          required=""
+          style="
+            border: 1px solid rgba(231, 231, 231, 1);
+            padding: 0.375rem 0.75rem;
+          "
+          title="Only letters and spaces are allowed."
+          oninput="validateInput(this)"
+        />
+
+        <label for="email" class="fw-500 mb-1">Email</label>
+        <input
+          type="email"
+          class="form-control book_meeting_input mb-3"
+          placeholder="Enter your email"
+          id="email"
+          name="email"
+          required=""
+          style="
+            border: 1px solid rgba(231, 231, 231, 1);
+            padding: 0.375rem 0.75rem;
+          "
+        />
+
+        <label for="email" class="fw-500 mb-1">Phone Number</label>
+        <input
+          type="number"
+          class="form-control book_meeting_input mb-3"
+          placeholder="Enter your phone number"
+          id="phone"
+          name="phone"
+          oninput="this.value = this.value.replace(/[^0-9]/g, '').slice(0, 15);"
+          maxlength="15"
+          style="
+            border: 1px solid rgba(231, 231, 231, 1);
+            padding: 0.375rem 0.75rem;
+          "
+        />
+
+        <button
+          class="btn w-100 bg-primary btncta py-2"
+          style="font-size: 19px"
+          type="submit"
+        >
+          You're All Set – Discover More
+        </button>
+        <!-- <div class="d-flex align-items-center justify-content-center">
+          <button id="FormCTA_bg" class="FormCTA_bg" type="submit">
+            <span class="font-20 d-flex align-items-center">
+              Book Your Slot Now
+              <div class="headingCTA px-3 py-2">
+                <img
+                  id="banner_btn_id"
+                  src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/CTA.png"
+                />
+              </div>
+            </span>
+          </button> 
+        </div>-->
+      </form>
+    </div>
+  </body>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      document
+        .getElementById("bannerForm")
+        .addEventListener("submit", validateForm);
+    });
+    function validateInput(input) {
+      const value = input.value;
+      const regex = /^[A-Za-z\s]*$/; // Only letters and spaces
+
+      if (!regex.test(value)) {
+        // If the value does not match the regex, remove the last character
+        input.value = value.slice(0, -1);
+      }
+    }
+
+    function validateForm(event) {
+      debugger;
+      event.preventDefault();
+      const form = event.target;
+
+      const otherServices =
+        form.elements["employee_benefits_specific_services"] == undefined
+          ? ""
+          : form.elements["employee_benefits_specific_services"].value;
+
+      const formData = {
+        firstname: form.elements["firstname"].value,
+        email: form.elements["email"].value,
+        phone: form.elements["phone"].value,
+      };
+
+      const formId = "357c8a07-1a79-49d3-9a4d-80f11ca8338b";
+      fetch(
+        `https://api.hsforms.com/submissions/v3/integration/submit/23620181/${formId}`,
+        {
+          method: "POST",
+          body: JSON.stringify({
+            fields: [
+              { name: "firstname", value: formData.firstname },
+              { name: "email", value: formData.email },
+              { name: "phone", value: formData.phone },
+            ],
+          }),
+          headers: {
+            "Content-Type": "application/json",
+          },
+        }
+      )
+        .then((response) => {
+          if (response.ok) {
+            form.reset();
+            console.log("Form submitted successfully:", response);
+            window.location.href =
+              "https://www.fbspl.com/services/insurance-bpo-outsourcing";
+          } else {
+            console.error("Error submitting form:", response);
+            alert("Error submitting form. Please try again.");
+          }
+        })
+        .catch((error) => {
+          console.error("Error submitting form:", error);
+          alert("Error submitting form. Please try again.");
+        });
+    }
+  </script>
+</html>

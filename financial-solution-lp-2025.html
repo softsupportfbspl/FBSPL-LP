@@ -1,0 +1,3376 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Financial Solutions & Support for Businesses | FBSPL</title>
+    <meta
+      name="description"
+      content="FBSPL offers expert financial solutions and tailored support to help your business stay efficient, compliant, and ready for growth."
+    />
+    <meta name="keywords" content="financial support, financial solution" />
+    <link rel="preconnect" href="https://d1585q1wairh36.cloudfront.net" />
+    <link
+      rel="preload"
+      as="image"
+      href="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/banwe.png"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="https://use.typekit.net/gpj3qcl.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://d1585q1wairh36.cloudfront.net/assets/LP/font.css"
+    />
+    <meta
+      property="og:image"
+      content="https://www.fbspl.com/assets/favicon/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/favicon/favicon-32x32.png"
+    />
+    <link
+      id="googleFonts"
+      href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800%7CShadows+Into+Light&display=swap"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://d1585q1wairh36.cloudfront.net/assets/LP/DM2/style.css"
+    />
+
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+          "gtm.start": new Date().getTime(),
+          event: "gtm.js",
+        });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-NLW7BR4R");
+    </script>
+
+    <style>
+      #typewriter::after {
+        content: "|";
+        animation: blink 0.7s infinite;
+      }
+
+      @keyframes blink {
+        0%,
+        100% {
+          opacity: 1;
+        }
+
+        50% {
+          opacity: 0;
+        }
+      }
+
+      .slick-track {
+        display: flex;
+      }
+      .testi-card {
+        margin-inline: 10px;
+        text-align: center;
+        padding: clamp(20px, 2.5vw, 32px);
+        border-radius: 20px;
+        border: 1px solid #e7e7e7;
+        background-color: #ffffff;
+        height: 100%;
+      }
+
+      .testi-rating {
+        font-size: 16px;
+        color: var(--primary);
+        /* star color */
+        letter-spacing: 2px;
+        margin-top: 4px;
+      }
+
+      .testi-slider {
+        position: relative;
+      }
+
+      .ckBefore {
+        position: relative;
+        display: block;
+        padding-left: 35px;
+        margin-bottom: 10px;
+        line-height: 1.6;
+      }
+
+      .ckBefore::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 6px;
+        width: 20px;
+        height: 20px;
+        background-image: url("https://d1585q1wairh36.cloudfront.net/assets/LP/FR/tick.svg");
+        background-size: contain;
+        background-repeat: no-repeat;
+      }
+
+      .ckBefore.black::before {
+        background-image: url("https://d1585q1wairh36.cloudfront.net/assets/LP/FR/b-tick.svg");
+      }
+
+      .ckBefore.green::before {
+        background-image: url("https://d1585q1wairh36.cloudfront.net/assets/LP/FR/cross.svg");
+      }
+
+      .form-step {
+        display: none;
+      }
+
+      .form-step.active {
+        display: block;
+        opacity: 1;
+        transform: translateX(0%);
+        position: relative;
+      }
+
+      .BanInput {
+        background-color: transparent;
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        border-radius: 10px;
+        color: white;
+        padding: 19px 25px;
+      }
+
+      .BanInput::placeholder {
+        color: rgba(255, 255, 255, 0.7);
+        opacity: 1;
+      }
+
+      .BanInput:-ms-input-placeholder {
+        color: rgba(255, 255, 255, 0.7);
+      }
+
+      .BanInput::-ms-input-placeholder {
+        color: rgba(255, 255, 255, 0.7);
+      }
+
+      .BanInput:focus {
+        outline: none;
+        border-color: #fff;
+      }
+
+      .service-card {
+        background: #fff;
+        border-radius: 30px;
+        transition: all 0.3s ease;
+        position: relative;
+        z-index: 1;
+        overflow: visible;
+        height: auto;
+        padding-top: 2rem;
+        border: 1px solid #e2e2e2;
+
+        .challangeIconcss.drop {
+          margin-inline: inherit;
+        }
+
+        &:hover {
+          background-color: var(--primary);
+          color: #ffffff !important;
+
+          .text-primary {
+            color: #ffffff !important;
+          }
+        }
+      }
+
+      .service-card.expanded {
+        height: auto;
+        overflow: visible;
+      }
+
+      .extra-text {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        height: 130px;
+      }
+
+      .service-card.expanded .extra-text {
+        max-width: 1000px;
+        display: inline;
+        opacity: 1;
+        white-space: normal;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        height: auto;
+      }
+
+      .hoverEffect:hover .hoverImg {
+        transform: rotateY(360deg);
+      }
+
+      .challangeIconcss {
+        background-color: #0123a4;
+        border-radius: 50%;
+        width: 65px;
+        height: 65px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .challangeIconcss.drop {
+        background-image: url("https://d1585q1wairh36.cloudfront.net/assets/LP/VA/it_icon.png");
+        background-color: transparent;
+        background-size: cover;
+        margin-inline: auto;
+        margin-bottom: 8px;
+      }
+
+      .challangeIconcss img {
+        padding: 10px;
+        background-color: transparent;
+        width: 60px;
+        transition: transform 0.6s ease;
+      }
+
+      .mainHeadingPPC {
+        text-align: center;
+        max-width: 1400px;
+        margin-inline: auto;
+
+        span {
+          display: inline-block;
+          padding-bottom: 8px;
+          line-height: 1.2;
+
+          &::after {
+            content: "";
+            display: block;
+            height: 2px;
+            width: min(264px, 100%);
+            background: #fb923c;
+            margin: 8px auto 0;
+            border-radius: 2px;
+          }
+        }
+      }
+
+      .ppc-banner {
+        background: linear-gradient(
+          180deg,
+          rgb(0 22 104 / 98%) 0%,
+          rgba(0, 44, 206, 0.8) 100%
+        );
+        position: relative;
+      }
+
+      .bg-gradient-up {
+        background: linear-gradient(180deg, #001668 0%, #002cce 100%);
+        position: relative;
+      }
+
+      .bg-gradient-up::before {
+        content: "";
+        position: absolute;
+        transform: translateY(-50%);
+        top: 50%;
+        left: 0;
+        width: 100%;
+        height: 80%;
+        background: url("https://d1585q1wairh36.cloudfront.net/assets/LP/PPC_LP/waves.svg");
+        pointer-events: none;
+      }
+
+      #particles-js {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        z-index: 0;
+      }
+
+      .lig {
+        background: #f3f3ff75;
+      }
+
+      .count {
+        border-radius: 20px;
+      }
+
+      .cursor-pointer {
+        cursor: pointer;
+      }
+
+      .ppc-content {
+        position: relative;
+        z-index: 1;
+      }
+
+      @media (min-width: 992px) {
+        .count {
+          border-radius: 260px;
+        }
+
+        .ps-lg-5 {
+          padding-left: 5.5rem !important;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .challangeIconcss img {
+          width: 45px;
+        }
+
+        .service-card.expanded {
+          position: relative;
+        }
+
+        .challangeIconcss {
+          width: 45px;
+          height: 45px;
+        }
+      }
+
+      .segmented-wrapper {
+        display: flex;
+        justify-content: center;
+        margin: 20px 0;
+      }
+
+      .segmented {
+        display: inline-flex;
+        gap: 8px;
+        padding: 6px;
+        background: #f6f6f6;
+        border-radius: 20px;
+      }
+
+      .segmented__btn {
+        appearance: none;
+        border: 0;
+        background: transparent;
+        padding: 10px 16px;
+        border-radius: 10px;
+        font-weight: 500;
+        line-height: 1.2;
+        cursor: pointer;
+        transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+        white-space: nowrap;
+      }
+
+      .segmented__btn:is(:hover, :focus-visible) {
+        box-shadow: 0 0 0 3px rgba(11, 92, 255, 0.15);
+        outline: none;
+      }
+
+      .segmented__btn:not(.is-active) {
+        background: #dfdfff;
+        color: var(--primary);
+      }
+
+      .segmented__btn.is-active {
+        background: #002cce;
+        color: #fff;
+      }
+
+      @media (max-width: 520px) {
+        .segmented {
+          display: flex;
+          flex-wrap: wrap;
+          width: 100%;
+        }
+
+        .segmented__btn {
+          flex: 1 1 100%;
+          text-align: center;
+        }
+      }
+
+      .floating-badge {
+        position: fixed;
+        left: 0;
+        top: 120px;
+        z-index: 1000;
+        width: 92px;
+        padding: 10px 8px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        border-radius: 0 24px 24px 0;
+        background: linear-gradient(180deg, #0a4cff 0%, #001243 100%);
+        box-shadow: 0 8px 24px rgba(0, 30, 120, 0.35);
+        transition: opacity 0.3s ease, transform 0.3s ease;
+      }
+
+      .floating-badge.hide {
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(20px);
+      }
+
+      .floating-badge .badge-item {
+        display: grid;
+        place-items: center;
+        background: rgba(255, 255, 255, 0.06);
+        border-radius: 12px;
+        padding: 8px;
+        transition: transform 0.2s ease, background 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+
+      .floating-badge .badge-item:hover {
+        transform: translateY(-2px);
+        background: rgba(255, 255, 255, 0.12);
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+      }
+
+      .floating-badge img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      @media (max-width: 576px) {
+        .floating-badge {
+          display: none;
+        }
+      }
+
+      @media only screen and (max-width: 768px) {
+        .trust-slide {
+          width: auto;
+        }
+      }
+
+      .mainbner {
+        background-image: url("https://d1585q1wairh36.cloudfront.net/assets/LP/FR/banwe.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: auto;
+      }
+
+      .floatingsec {
+        background-color: #011667;
+        border-radius: 20px;
+        margin-top: -3rem;
+        z-index: 4;
+        position: relative;
+      }
+    </style>
+    <style>
+      :root {
+        --card-w: clamp(285px, 28vw, 320px);
+        --card-h: clamp(410px, 38vw, 440px);
+        --stack-gap: clamp(10px, 1.8vw, 18px);
+      }
+
+      .stack-wrap {
+        position: relative;
+        width: var(--card-w);
+        height: var(--card-h);
+        margin-inline: auto;
+        perspective: 1200px;
+        will-change: transform;
+      }
+
+      .stack-area {
+        display: grid;
+        place-items: center;
+        padding: 12px;
+      }
+
+      .stack {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+
+      .stack-card {
+        position: absolute;
+        inset: 0;
+        border-radius: 18px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14);
+        background: #fff;
+        display: grid;
+        grid-template-rows: 1fr auto;
+        transform-origin: center;
+        user-select: none;
+        touch-action: none;
+      }
+
+      .stack-card .img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        grid-row: 1 / 2;
+      }
+
+      .stack-card .meta {
+        padding: 12px 14px;
+        background: linear-gradient(#fff, #f9fafb);
+      }
+
+      .stack-card hr {
+        color: black;
+        margin: 0.5rem 0;
+      }
+
+      .stack {
+        transform-style: preserve-3d;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .stack-card {
+          transition: none !important;
+          animation: none !important;
+        }
+      }
+
+      .what-we-offer-section {
+        background: linear-gradient(180deg, #001668 0%, #002cce 100%);
+        min-height: 600px;
+        position: relative;
+      }
+
+      .what-we-offer-section::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+        pointer-events: none;
+      }
+
+      .cards-container {
+        position: relative;
+        min-height: 400px;
+        padding-top: 20px;
+        /* min-height: 150vh; */
+      }
+
+      .whatCard {
+        background: white;
+        border-radius: 16px;
+        padding: 16px 19px;
+        margin-bottom: 20px;
+        position: sticky;
+        overflow: hidden;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        border-top-left-radius: 18px;
+        border-top-right-radius: 18px;
+
+        /* Transition for a smooth visual effect */
+        transition: top 0.3s ease-in-out;
+      }
+
+      /* Set different top and Z-INDEX values for the correct overlap:
+   The cards appearing later (lower in the list) must have a HIGHER z-index 
+   to overlap the cards that are already stuck (higher in the list). */
+      .whatCard:nth-child(1) {
+        top: 20px;
+        /* First card sticks first and is on the bottom */
+        z-index: 1;
+      }
+
+      .whatCard:nth-child(2) {
+        top: 60px;
+        /* Second card sticks later, overlaps the first */
+        z-index: 2;
+      }
+
+      .whatCard:nth-child(3) {
+        top: 100px;
+        /* Third card sticks later, overlaps the second */
+        z-index: 3;
+      }
+
+      .whatCard:nth-child(4) {
+        top: 140px;
+        /* Fourth card sticks last, overlaps the third and is visually on top */
+        z-index: 4;
+      }
+
+      /* Optional: Adjust the sticky content container for a better visual flow */
+      @media (min-width: 992px) {
+        .content-container {
+          position: sticky;
+          top: 2rem;
+          align-self: flex-start;
+          z-index: 5;
+          /* Ensure content is on top of the stack */
+        }
+      }
+
+      .whatCard-number {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 38px;
+        height: 38px;
+        background: var(--primary);
+        border-radius: 50%;
+        color: white;
+        font-weight: bold;
+        font-size: 18px;
+        flex-shrink: 0;
+      }
+
+      .whatCard p {
+        position: relative;
+        z-index: 1;
+      }
+
+      .whatCard-flower {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        bottom: -21px;
+        right: -30px;
+        opacity: 0.5;
+        pointer-events: none;
+        animation: rotate 4s linear infinite;
+      }
+
+      @keyframes rotate {
+        from {
+          transform: rotate(0deg);
+        }
+
+        to {
+          transform: rotate(90deg);
+        }
+      }
+
+      .whatCard-flower img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+
+      @media (min-width: 992px) {
+        .content-container {
+          position: sticky;
+          top: 2rem;
+          align-self: flex-start;
+          z-index: 5;
+        }
+      }
+    </style>
+    <style>
+      :root {
+        --card-w: clamp(285px, 28vw, 320px);
+        --card-h: clamp(410px, 38vw, 440px);
+        --stack-gap: clamp(10px, 1.8vw, 18px);
+      }
+
+      .what-we-offer-section {
+        background: linear-gradient(180deg, #001668 0%, #002cce 100%);
+        min-height: 600px;
+        position: relative;
+      }
+
+      .cards-container {
+        position: relative;
+        min-height: 400px;
+        padding-top: 20px;
+        /* Increased height to allow all cards to fully stick and overlap */
+        /* min-height: 180vh; */
+      }
+
+      .whatCard {
+        background: white;
+        border-radius: 16px;
+        padding: 16px 19px;
+        margin-bottom: 20px;
+        position: sticky;
+        overflow: hidden;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        border-top-left-radius: 18px;
+        border-top-right-radius: 18px;
+
+        /* Initial position: Off-screen to the right */
+        transform: translateX(100%);
+
+        /* Smooth transition for position and transform */
+        transition: top 0.3s ease-in-out,
+          transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      }
+
+      /* CLASS FOR SLIDE-IN EFFECT */
+      .whatCard.slide-in {
+        transform: translateX(0);
+        /* Final position: fully visible */
+      }
+
+      /* CLASS FOR SLIDE-OUT EFFECT */
+      .whatCard.slide-out {
+        transform: translateX(100%);
+        /* Move off-screen to the right */
+      }
+
+      /* Set different top and Z-INDEX values for the correct overlap: 
+     * The cards appearing later (lower in the list) must have a HIGHER z-index  
+     * to overlap the cards that are already stuck (higher in the list). */
+      .whatCard:nth-child(1) {
+        top: 20px;
+        z-index: 1;
+      }
+
+      .whatCard:nth-child(2) {
+        top: 60px;
+        z-index: 2;
+      }
+
+      .whatCard:nth-child(3) {
+        top: 100px;
+        z-index: 3;
+      }
+
+      .whatCard:nth-child(4) {
+        top: 140px;
+        z-index: 4;
+      }
+
+      /* ... (rest of your existing styles for content, flower, etc.) ... */
+      .whatCard-number {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 38px;
+        height: 38px;
+        background: #007bff;
+        /* Assuming primary color is a shade of blue */
+        border-radius: 50%;
+        color: white;
+        font-weight: bold;
+        font-size: 18px;
+        flex-shrink: 0;
+      }
+
+      .whatCard p {
+        position: relative;
+        z-index: 1;
+      }
+
+      .whatCard-flower {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        bottom: -21px;
+        right: -30px;
+        opacity: 0.5;
+        pointer-events: none;
+        animation: rotate 4s linear infinite;
+      }
+
+      @keyframes rotate {
+        from {
+          transform: rotate(0deg);
+        }
+
+        to {
+          transform: rotate(90deg);
+        }
+      }
+
+      .whatCard-flower img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+
+      .what-we-offer-section-second-col {
+        background: linear-gradient(180deg, #001668 -4%, #002cce 105%);
+        z-index: 9999;
+      }
+
+      @media (min-width: 992px) {
+        .content-container {
+          position: sticky;
+          top: 2rem;
+          align-self: flex-start;
+          z-index: 5;
+        }
+      }
+
+      @media (max-width: 992px) {
+        .what-we-offer-section-second-col {
+          background: none;
+          z-index: 9999;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-NLW7BR4R"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <nav class="navbar navbar-expand-lg bg-white py-lg-0">
+      <div class="container">
+        <img
+          src="https://d1585q1wairh36.cloudfront.net/assets/Logo/Logo.svg"
+          alt="FBSPL LOGO"
+          class="header-logo ps-2"
+        />
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul
+            class="navbar-nav mb-2 mb-lg-0 ms-auto py-3"
+            style="align-items: baseline"
+          >
+            <li class="nav-item me-4 mt-3 mt-lg-0">
+              <a href="#aboutFBSPL" class="" onclick="closeNavbar()">
+                <h6 class="font-22-16 fw-400 text-md-end text-black">
+                  About Us
+                </h6>
+              </a>
+            </li>
+            <li class="nav-item me-4 mt-3 mt-lg-0">
+              <a href="#Services" class="" onclick="closeNavbar()">
+                <h6 class="font-22-16 fw-400 text-md-end text-black">
+                  Services
+                </h6>
+              </a>
+            </li>
+
+            <li class="nav-item me-4 mt-3 mt-lg-0">
+              <a href="#WhatWeOffer" class="" onclick="closeNavbar()">
+                <h6 class="font-22-16 fw-400 text-md-end text-black">
+                  What We Offer
+                </h6>
+              </a>
+            </li>
+            <li class="nav-item me-4 mt-3 mt-lg-0">
+              <a href="#why-us" class="" onclick="closeNavbar()">
+                <h6 class="font-22-16 fw-400 text-md-end text-black">Why Us</h6>
+              </a>
+            </li>
+            <li class="nav-item me-4 mt-3 mt-lg-0">
+              <a href="#Testimonial" class="" onclick="closeNavbar()">
+                <h6 class="font-22-16 fw-400 text-md-end text-black">
+                  Testimonial
+                </h6>
+              </a>
+            </li>
+            <li class="nav-item me-4 mt-3 mt-lg-0">
+              <a href="tel:+12409790061" class="text-black fw-bold font-22-16">
+                <span
+                  ><img
+                    src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/phone-call.svg"
+                    alt="phone"
+                    width="25px"
+                    style="filter: brightness(0.1)"
+                    height="25px" /></span
+                >+1-240-979-0061
+              </a>
+            </li>
+            <li class="nav-item mt-3 mt-lg-0">
+              <a
+                href="#Getintouch"
+                class="CTA-Zindex anchorCTA mb-2"
+                onclick="closeNavbar()"
+              >
+                <button class="navCTA bg-primary font-22-16 text-white">
+                  Request a Demo
+                </button>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main id="mainBanner" class="container-fluid mainbner">
+      <div class="container">
+        <div class="row g-5 pt-5">
+          <div
+            class="text-white col-lg-7 py-5 d-flex justify-content-center flex-column text-center text-md-start"
+          >
+            <h3 class="font-Big fw-500 mb-3">
+              Expert Solutions in Financial Reporting and Accounting
+            </h3>
+            <p class="fs-24 my-4">
+              When you need timely
+              <span id="typewriter" class="text-orange fw-bold"></span>, we
+              provide expertise your business deserves.
+            </p>
+            <p class="font-22">
+              Outsource financial reporting services to specialists who go
+              beyond compliance. From cost accounting to financial planning and
+              analysis services, FBSPL transforms raw numbers into real-time
+              insights.
+            </p>
+
+            <div class="py-lg-4 py-2">
+              <form
+                id="bannerForm"
+                class="js-lp-form d-flex align-items-center"
+                data-formid="94afcf19-9902-4203-89a0-2fae5f52f228"
+              >
+                <div
+                  class="form-inner align-items-center gap-4 d-block d-md-flex w-100"
+                  style="max-width: 750px"
+                >
+                  <div class="row flex-grow-1">
+                    <div class="emailInput col-sm-12 form-step pb-3 active">
+                      <input
+                        type="email"
+                        class="BanInput w-100"
+                        placeholder="Enter Email"
+                        name="email"
+                        required
+                        tabindex="-1"
+                      />
+                    </div>
+                    <div class="col-sm-6 form-step pb-3">
+                      <input
+                        type="text"
+                        class="BanInput w-100"
+                        placeholder="Full Name*"
+                        name="firstname"
+                        required
+                        tabindex="-1"
+                      />
+                    </div>
+                    <div class="col-sm-6 form-step pb-3">
+                      <input
+                        type="tel"
+                        class="BanInput w-100"
+                        placeholder="Phone*"
+                        name="phone"
+                        required
+                        oninput="this.value = this.value.replace(/[^0-9]/g, '');"
+                        tabindex="0"
+                      />
+                    </div>
+                    <div class="col-sm-6 form-step pb-3">
+                      <input
+                        type="text"
+                        class="BanInput w-100"
+                        placeholder="Website URL*"
+                        name="website"
+                        required
+                        tabindex="-1"
+                      />
+                    </div>
+                    <div class="col-sm-6 form-step pb-3">
+                      <input
+                        type="text"
+                        class="BanInput w-100"
+                        placeholder="Country*"
+                        name="country"
+                        required
+                        tabindex="-1"
+                      />
+                    </div>
+                    <div class="col-sm-6 form-step pb-3">
+                      <input
+                        type="text"
+                        class="BanInput w-100"
+                        placeholder="Share your requirement"
+                        name="share_your_requirement"
+                        tabindex="-1"
+                      />
+                    </div>
+                  </div>
+                  <div id="submitBtnContainer" class="pb-3">
+                    <button
+                      type="submit"
+                      id="nextBtn"
+                      class="whiteBtn font-28-20 fw-500 w-100 d-flex justify-content-center align-items-center"
+                      style="padding: 19px 25px; max-height: 70px"
+                    >
+                      Schedule a Consultation
+                      <img
+                        src="https://d1585q1wairh36.cloudfront.net/assets/LP/BCTA.png"
+                        width="30"
+                        class="ms-3"
+                      />
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="col-lg-5 pb-3">
+            <div class="stack-area">
+              <div class="stack-wrap" id="cardStack">
+                <div class="stack" aria-live="polite">
+                  <article class="stack-card">
+                    <img
+                      src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/Rectangle 38983.png"
+                      class="img"
+                    />
+                    <div class="meta">
+                      <h5 class="text-primary font-28-20 fw-500">
+                        Cost Accounting
+                      </h5>
+                      <hr />
+                      <p class="fs-16 text-black">
+                        Cost objective identification | Cost allocation | Final
+                        cost calculation
+                      </p>
+                      <a href="#Services">
+                        <div
+                          class="fs-16 text-orange fw-bolder cursor-pointer mt-3 read-more-btn1 text-end"
+                        >
+                          <span> Read More </span>
+                          <img
+                            src="https://d1585q1wairh36.cloudfront.net/assets/LP/VA/o-ar.png"
+                            class="ms-2"
+                            width="10"
+                          />
+                        </div>
+                      </a>
+                    </div>
+                  </article>
+                  <article class="stack-card">
+                    <img
+                      src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/Rectangle 38984.png"
+                      class="img"
+                    />
+                    <div class="meta">
+                      <h5 class="text-primary font-28-20 fw-500">
+                        Inventory Accounting
+                      </h5>
+                      <hr />
+                      <p class="fs-16 text-black">
+                        Stock tracking | Item valuation | Inventory method
+                        selection
+                      </p>
+                      <a href="#Services">
+                        <div
+                          class="fs-16 text-orange fw-bolder cursor-pointer mt-3 read-more-btn1 text-end"
+                        >
+                          <span> Read More </span>
+                          <img
+                            src="https://d1585q1wairh36.cloudfront.net/assets/LP/VA/o-ar.png"
+                            class="ms-2"
+                            width="10"
+                          />
+                        </div>
+                      </a>
+                    </div>
+                  </article>
+                  <article class="stack-card">
+                    <img
+                      src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/Rectangle 38985.png"
+                      class="img"
+                    />
+                    <div class="meta">
+                      <h5 class="text-primary font-28-20 fw-500">
+                        Reconciliation Reporting
+                      </h5>
+                      <hr />
+                      <p class="fs-16 text-black">
+                        Data gathering | Record matching | Discrepancy
+                        investigation
+                      </p>
+                      <a href="#Services">
+                        <div
+                          class="fs-16 text-orange fw-bolder cursor-pointer mt-3 read-more-btn1 text-end"
+                        >
+                          <span> Read More </span>
+                          <img
+                            src="https://d1585q1wairh36.cloudfront.net/assets/LP/VA/o-ar.png"
+                            class="ms-2"
+                            width="10"
+                          />
+                        </div>
+                      </a>
+                    </div>
+                  </article>
+                  <article class="stack-card">
+                    <img
+                      src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/Rectangle 38986.png"
+                      class="img"
+                    />
+                    <div class="meta">
+                      <h5 class="text-primary font-28-20 fw-500">
+                        Financial Planning & Analysis
+                      </h5>
+                      <hr />
+                      <p class="fs-16 text-black">
+                        Data validation | Analytical modeling | Insight sharing
+                      </p>
+                      <a href="#Services">
+                        <div
+                          class="fs-16 text-orange fw-bolder cursor-pointer mt-3 read-more-btn1 text-end"
+                        >
+                          <span> Read More </span>
+                          <img
+                            src="https://d1585q1wairh36.cloudfront.net/assets/LP/VA/o-ar.png"
+                            class="ms-2"
+                            width="10"
+                          />
+                        </div>
+                      </a>
+                    </div>
+                  </article>
+                  <article class="stack-card">
+                    <img
+                      src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/Rectangle 38987.png"
+                      class="img"
+                    />
+                    <div class="meta">
+                      <h5 class="text-primary font-28-20 fw-500">
+                        Cashflow Analysis
+                      </h5>
+                      <hr />
+                      <p class="fs-16 text-black">
+                        Data review | Trend forecasting | Cash strategy design
+                      </p>
+                      <a href="#Services">
+                        <div
+                          class="fs-16 text-orange fw-bolder cursor-pointer mt-3 read-more-btn1 text-end"
+                        >
+                          <span> Read More </span>
+                          <img
+                            src="https://d1585q1wairh36.cloudfront.net/assets/LP/VA/o-ar.png"
+                            class="ms-2"
+                            width="10"
+                          />
+                        </div>
+                      </a>
+                    </div>
+                  </article>
+                  <!-- <article class="stack-card">
+                    <img
+                      src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/Rectangle 38988.png"
+                      class="img"
+                    />
+                    <div class="meta">
+                      <h5 class="text-primary font-28-20 fw-500">
+                        Balance Sheet Preparation
+                      </h5>
+                      <hr />
+                      <p class="fs-16 text-black">
+                        Data organization | Asset and liability reporting |
+                        Equity calculations
+                      </p>
+                      <a href="#Services">
+                        <div
+                          class="fs-16 text-orange fw-bolder cursor-pointer mt-3 read-more-btn1 text-end"
+                        >
+                          <span> Read More </span>
+                          <img
+                            src="https://d1585q1wairh36.cloudfront.net/assets/LP/VA/o-ar.png"
+                            class="ms-2"
+                            width="10"
+                          />
+                        </div>
+                      </a>
+                    </div>
+                  </article> -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <aside class="floating-badge" aria-label="Certifications">
+      <a class="badge-item" aria-label="Clutch rating">
+        <img
+          src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/clutch.png"
+          alt="Clutch 4.9/5"
+        />
+      </a>
+      <a class="badge-item" aria-label="ISO 27001">
+        <img
+          src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/iso.png"
+          alt="ISO 27001"
+        />
+      </a>
+      <a class="badge-item" aria-label="GDPR compliant">
+        <img
+          src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/GDPR.png"
+          alt="GDPR Compliant"
+        />
+      </a>
+    </aside>
+
+    <section
+      class="pt-5 pb-4 position-relative"
+      style="background-color: #fbfbff"
+      data-badge-target
+    >
+      <div class="container">
+        <div class="mainHeadingPPC text-black">
+          <h2 class="font-48-30 fw-500 minParra">
+            <span> Proudly serving <b>businesses worldwide</b></span>
+          </h2>
+        </div>
+        <div class="trusted-slider-logo">
+          <div class="trusted-slide-track">
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                style="max-width: 300px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/All Logo File-02.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                style="max-width: 300px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/All Logo File-06.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                style="max-width: 300px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/All Logo File-01.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                style="max-width: 300px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/All Logo File-12.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                style="max-width: 300px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/All Logo File-13.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                style="max-width: 300px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/All Logo File-14.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                style="max-width: 300px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/All Logo File-05.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                style="max-width: 300px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/All Logo File-07.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                style="max-width: 300px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/All Logo File-11.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                style="max-width: 300px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/All Logo File-12.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                style="max-width: 300px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/All Logo File-13.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                style="max-width: 300px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/All Logo File-14.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                style="max-width: 300px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/All Logo File-05.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                style="max-width: 300px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/All Logo File-07.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                style="max-width: 300px"
+                src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/All Logo File-11.png"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="py-5 position-relative"
+      id="aboutFBSPL"
+      style="
+        background: url('https://d1585q1wairh36.cloudfront.net/assets/LP/VA/4907157 1.png')
+          center no-repeat;
+        background-size: cover;
+      "
+      data-badge-target
+    >
+      <div class="container">
+        <div class="mainHeadingPPC text-black">
+          <h2 class="font-48-30 fw-500 minParra" style="max-width: 1100px">
+            Reliable Systems.<br />
+            <span class="fw-700">
+              Strategic Guidance. Enhanced Efficiency.</span
+            >
+          </h2>
+        </div>
+        <p class="font-24-16 my-5 minParra" style="max-width: 1200px">
+          At FBSPL, we blend deep financial knowledge with automation to
+          strengthen our finance and accounting consulting services. From
+          bookkeepers to fractional CFOs, our experts strategically apply AI to
+          enhance, not replace, human expertise.
+        </p>
+
+        <div class="container leftLap">
+          <div
+            class="count mx-lg-0 ms-lg-auto"
+            style="background-color: #062ad3"
+          >
+            <div class="row">
+              <div
+                class="col-lg-7 text-center text-lg-start text-white py-4 gy-3 mt-0 align-content-center ps-lg-5"
+              >
+                <div class="row">
+                  <div class="col-md-4 py-2 py-md-0 stat-box">
+                    <img
+                      src="https://d1585q1wairh36.cloudfront.net/assets/LP/BPO/customer-review.svg"
+                      class=""
+                      width="47px"
+                    />
+                    <p class="fw-700 font-34-19 mb-0">
+                      <span
+                        class="counter"
+                        data-countto="18"
+                        data-duration="4000"
+                      ></span
+                      >+
+                    </p>
+                    <p class="fs-16 fw-bolder mb-0">Years of experience</p>
+                  </div>
+                  <div class="col-md-4 py-2 py-md-0 stat-box">
+                    <img
+                      src="https://d1585q1wairh36.cloudfront.net/assets/LP/BPO/customer-retention.svg"
+                      class=""
+                      width="47px"
+                    />
+                    <p class="fw-700 font-34-19 mb-0">
+                      <span
+                        class="counter"
+                        data-countto="100"
+                        data-duration="4000"
+                      ></span
+                      >+
+                    </p>
+                    <p class="fs-16 fw-bolder mb-0">
+                      Accounting and Bookkeeping experts
+                    </p>
+                  </div>
+                  <div class="col-md-4 py-2 py-md-0 stat-box">
+                    <img
+                      src="https://d1585q1wairh36.cloudfront.net/assets/LP/BPO/public-relation.svg"
+                      class=""
+                      width="47px"
+                    />
+                    <p class="fw-700 font-34-19 mb-0">
+                      <span
+                        class="counter"
+                        data-countto="550"
+                        data-duration="4000"
+                      ></span
+                      >+
+                    </p>
+                    <p class="fs-16 fw-bolder mb-0">Happy clients</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-5 d-none d-lg-block">
+                <img
+                  src="https://d1585q1wairh36.cloudfront.net/assets/LP/BPO/markup.jpg"
+                  class="w-100 h-100 count"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="what-we-offer-section py-5" id="WhatWeOffer">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6 order-2 order-lg-1">
+            <div class="cards-container">
+              <div class="whatCard" data-delay="100" data-sticky-top="20">
+                <div class="d-flex align-items-center gap-3 mb-2">
+                  <div class="whatCard-number">1</div>
+                  <h3 class="mb-0 text-primary font-28-20 fw-500">
+                    Customized Weekly & Monthly Updates
+                  </h3>
+                </div>
+                <p class="font-24-16">
+                  Our team prepares standard financial documents, including
+                  profit and loss statements and balance sheet reconciliation,
+                  tailored by department, service line, or entity to provide
+                  precise visibility into organizational performance.
+                </p>
+                <div class="whatCard-flower">
+                  <img
+                    src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/flower1.png"
+                  />
+                </div>
+              </div>
+
+              <div class="whatCard" data-delay="300" data-sticky-top="60">
+                <div class="d-flex align-items-center gap-3 mb-2">
+                  <div class="whatCard-number">2</div>
+                  <h3 class="mb-0 text-primary font-28-20 fw-500">
+                    Leadership & Executive Summaries
+                  </h3>
+                </div>
+                <p class="font-24-16">
+                  We develop concise, decision-oriented reports for executives,
+                  highlighting key performance indicators, significant trends,
+                  and the overall financial condition of the organization.
+                </p>
+                <div class="whatCard-flower">
+                  <img
+                    src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/flower2.png"
+                  />
+                </div>
+              </div>
+
+              <div class="whatCard" data-delay="600" data-sticky-top="100">
+                <div class="d-flex align-items-center gap-3 mb-2">
+                  <div class="whatCard-number">3</div>
+                  <h3 class="mb-0 text-primary font-28-20 fw-500">
+                    Departmental Performance Breakdowns
+                  </h3>
+                </div>
+                <p class="font-24-16">
+                  Our analyses present results at the departmental or
+                  cost-center level, enabling refined planning, optimized
+                  resource allocation, and enhanced accountability across the
+                  organization.
+                </p>
+                <div class="whatCard-flower">
+                  <img
+                    src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/flower1.png"
+                  />
+                </div>
+              </div>
+
+              <div class="whatCard" data-delay="900" data-sticky-top="140">
+                <div class="d-flex align-items-center gap-3 mb-2">
+                  <div class="whatCard-number">4</div>
+                  <h3 class="mb-0 text-primary font-28-20 fw-500">
+                    Historical Performance Review
+                  </h3>
+                </div>
+                <p class="font-24-16">
+                  We provide comprehensive financial analysis reports that
+                  evaluate performance trends and variances over time. These
+                  insights reveal underlying patterns and support data-driven,
+                  strategic decision-making.
+                </p>
+                <div class="whatCard-flower">
+                  <img
+                    src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/flower2.png"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col-lg-6 order-1 order-lg-2 mb-4 mb-lg-0 what-we-offer-section-second-col"
+          >
+            <div class="content-container text-white">
+              <div class="mainHeadingPPC text-start">
+                <h2 class="font-48-30 fw-500">
+                  <span>What We Offer</span>
+                </h2>
+              </div>
+              <p class="font-24-16">
+                We deliver meticulously structured financial reports designed
+                for board and stakeholder review. These reports provide
+                leadership with actionable insights into current performance,
+                historical trends, and their broader business implications.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="py-5 position-relative"
+      style="background-color: #fbfbff"
+      id="Services"
+    >
+      <div class="container">
+        <div class="mainHeadingPPC text-black">
+          <h2 class="font-48-30 fw-500 minParra" style="max-width: 700px">
+            Beyond Finance
+            <span> Our All-in-one <b>Reporting Services</b></span>
+          </h2>
+        </div>
+        <p class="font-24-16 mt-4 mb-0 minParra" style="max-width: 800px">
+          Comprehensive, compliant, and insight-driven solutions designed to
+          simplify reporting, eliminate errors, and empower smarter financial
+          decisions.
+        </p>
+        <div class="row mt-5">
+          <div class="col-lg-6">
+            <div class="row g-3">
+              <div class="col-md-6 position-relative">
+                <div
+                  class="service-card hoverEffect p-4"
+                  data-hover="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/11 5.png"
+                >
+                  <div class="challangeIconcss drop">
+                    <img
+                      src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/profit 1.svg"
+                      class="hoverImg"
+                    />
+                  </div>
+                  <div class="extra-text">
+                    <h4 class="fs-24 text-primary">Cost Accounting</h4>
+                    <p class="font-20-16">
+                      Gain complete visibility over your business expenses with
+                      our cost accounting services. We deliver clear breakdowns
+                      of direct and indirect costs, identify inefficiencies, and
+                      optimize financial operations. With precise reporting, you
+                      can make confident, data-driven decisions.
+                    </p>
+                    <p class="font-20-16">
+                      <b>What we do:</b> Cost objective identification | Cost
+                      allocation | Final cost calculation | Financial report
+                      preparation
+                    </p>
+                  </div>
+                  <div>
+                    <div
+                      class="fs-16 text-orange fw-bolder cursor-pointer mt-3 read-more-btn1 text-end"
+                    >
+                      <span> Read More </span>
+                      <img
+                        src="https://d1585q1wairh36.cloudfront.net/assets/LP/VA/o-ar.png"
+                        class="ms-2"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 position-relative">
+                <div
+                  class="service-card hoverEffect p-4"
+                  data-hover="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/11 6.png"
+                >
+                  <div class="challangeIconcss drop">
+                    <img
+                      src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/product-management 1.svg"
+                      class="hoverImg"
+                    />
+                  </div>
+                  <div class="extra-text">
+                    <h4 class="fs-24 text-primary">Inventory Accounting</h4>
+                    <p class="font-20-16">
+                      Streamline your inventory management with accurate
+                      accounting that ensures operational efficiency. We track
+                      and value your inventory in real time, preventing costly
+                      overstocking or shortages while improving balance sheet
+                      accuracy.
+                    </p>
+                    <p class="font-20-16">
+                      <b>What we do:</b> Stock tracking | Item valuation |
+                      Inventory method selection | Balance sheet reporting
+                    </p>
+                  </div>
+                  <div>
+                    <div
+                      class="fs-16 text-orange fw-bolder cursor-pointer mt-3 read-more-btn1 text-end"
+                    >
+                      <span> Read More </span>
+                      <img
+                        src="https://d1585q1wairh36.cloudfront.net/assets/LP/VA/o-ar.png"
+                        class="ms-2"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 position-relative">
+                <div
+                  class="service-card hoverEffect p-4"
+                  data-hover="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/11 7.png"
+                >
+                  <div class="challangeIconcss drop">
+                    <img
+                      src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/deal 1.svg"
+                      class="hoverImg"
+                    />
+                  </div>
+                  <div class="extra-text">
+                    <h4 class="fs-24 text-primary">Reconciliation Reporting</h4>
+                    <p class="font-20-16">
+                      Eliminate discrepancies and safeguard financial integrity
+                      with our reconciliation services. We align records across
+                      accounts, settlements, and ledgers, helping you prevent
+                      fraud, enhance audits, and strengthen data reliability.
+                    </p>
+                    <p class="font-20-16">
+                      <b>What we do:</b> Data gathering | Record matching |
+                      Discrepancy investigation | Error resolution |
+                      Reconciliation reports
+                    </p>
+                  </div>
+                  <div>
+                    <div
+                      class="fs-16 text-orange fw-bolder cursor-pointer mt-3 read-more-btn1 text-end"
+                    >
+                      <span> Read More </span>
+                      <img
+                        src="https://d1585q1wairh36.cloudfront.net/assets/LP/VA/o-ar.png"
+                        class="ms-2"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 position-relative">
+                <div
+                  class="service-card hoverEffect p-4"
+                  data-hover="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/11 8.png"
+                >
+                  <div class="challangeIconcss drop">
+                    <img
+                      src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/report (1) 1.svg"
+                      class="hoverImg"
+                    />
+                  </div>
+                  <div class="extra-text">
+                    <h4 class="fs-24 text-primary">
+                      Financial Planning & Analysis (FP&A)
+                    </h4>
+                    <p class="font-20-16">
+                      Turn complex financial data into an actionable strategy.
+                      Through forecasting, financial modeling, and performance
+                      tracking, we provide insights that uncover opportunities,
+                      mitigate risks, and align with your business goals.
+                    </p>
+                    <p class="font-20-16">
+                      <b>What we do:</b> Data validation | Analytical modeling |
+                      Insight sharing | Financial plan creation | Plan
+                      monitoring
+                    </p>
+                  </div>
+                  <div>
+                    <div
+                      class="fs-16 text-orange fw-bolder cursor-pointer mt-3 read-more-btn1 text-end"
+                    >
+                      <span> Read More </span>
+                      <img
+                        src="https://d1585q1wairh36.cloudfront.net/assets/LP/VA/o-ar.png"
+                        class="ms-2"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 position-relative">
+                <div
+                  class="service-card hoverEffect p-4"
+                  data-hover="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/11 9.png"
+                >
+                  <div class="challangeIconcss drop">
+                    <img
+                      src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/money-flow 1.svg"
+                      class="hoverImg"
+                    />
+                  </div>
+                  <div class="extra-text">
+                    <h4 class="fs-24 text-primary">Cashflow Analysis</h4>
+                    <p class="font-20-16">
+                      Achieve full transparency into inflows and outflows with
+                      our cashflow analysis solutions. We forecast future needs,
+                      highlight expense gaps, and design strategies to maintain
+                      liquidity and strengthen financial stability.
+                    </p>
+                    <p class="font-20-16">
+                      <b>What we do:</b> Data review | Trend forecasting | Cash
+                      strategy design | Cashflow reporting
+                    </p>
+                  </div>
+                  <div>
+                    <div
+                      class="fs-16 text-orange fw-bolder cursor-pointer mt-3 read-more-btn1 text-end"
+                    >
+                      <span> Read More </span>
+                      <img
+                        src="https://d1585q1wairh36.cloudfront.net/assets/LP/VA/o-ar.png"
+                        class="ms-2"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 position-relative">
+                <div
+                  class="service-card hoverEffect p-4"
+                  data-hover="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/11 4.png"
+                >
+                  <div class="challangeIconcss drop">
+                    <img
+                      src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/balance-sheet 1.svg"
+                      class="hoverImg"
+                    />
+                  </div>
+                  <div class="extra-text">
+                    <h4 class="fs-24 text-primary">
+                      Balance Sheet Preparation
+                    </h4>
+                    <p class="font-20-16">
+                      Ensure accurate and compliant statements that reflect your
+                      company’s financial health. Our experts prepare balance
+                      sheets in accordance with GAAP/IFRS, giving you clarity on
+                      assets, liabilities, and equity.
+                    </p>
+                    <p class="font-20-16">
+                      <b>What we do:</b> Data organization | Asset and liability
+                      reporting | Equity calculations | Final balance sheet
+                      preparation
+                    </p>
+                  </div>
+                  <div>
+                    <div
+                      class="fs-16 text-orange fw-bolder cursor-pointer mt-3 read-more-btn1 text-end"
+                    >
+                      <span> Read More </span>
+                      <img
+                        src="https://d1585q1wairh36.cloudfront.net/assets/LP/VA/o-ar.png"
+                        class="ms-2"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 d-none d-lg-block">
+            <img
+              src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/image 2.png"
+              id="imgChange"
+              class="content-container img-fluid"
+              style="box-shadow: 0px 6px 10px 0px #0000000a"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ppc-banner">
+      <div id="particles-js"></div>
+      <div class="container-fluid position-relative">
+        <div class="py-5 text-white text-center ppc-content position-relative">
+          <h3 class="font-Big fw-500 mb-3 text-center text-white">
+            Make reporting
+            <br />
+            easier to trust, use, and explain.
+          </h3>
+
+          <div class="d-flex justify-content-center mt-4 w-100">
+            <a href="#Getintouch">
+              <button
+                type="button"
+                class="whiteBtn font-28-20 fw-500 px-5 py-3 d-flex align-items-center"
+              >
+                Schedule a call
+                <img
+                  src="https://d1585q1wairh36.cloudfront.net/assets/LP/IBAO_LP/IBAO_LP_arrow_vector.png"
+                  width="30"
+                  class="ms-3"
+                />
+                <span class="blueCTA"></span>
+              </button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 position-relative" style="background-color: #fbfbff">
+      <div class="container">
+        <div class="mainHeadingPPC text-black">
+          <h2 class="font-48-30 fw-500 minParra">
+            <span> Software to <b>support reporting</b></span>
+          </h2>
+        </div>
+        <p class="font-24-16 mt-4 mb-0 minParra" style="max-width: 800px">
+          We set up reporting software that turns your data into clean,
+          shareable outputs across entities or departments.
+        </p>
+        <div class="trusted-slider-logo">
+          <div class="trusted-slide-track">
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool Zoho"
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/applied.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool QuickBooks "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/ams360.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool NetSuite "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/hawksoft.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool Zoho  "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/adp.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool Zoho  "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/paychex.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool Zoho  "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/gusto.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool Zoho  "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/hero.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool Zoho  "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/zoho.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool QuickBooks "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/quickbooks.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool NetSuite "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/netsuite.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool odoo "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/odoo.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool xero "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/xero.png"
+              />
+            </div>
+
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool Zoho"
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/applied.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool QuickBooks "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/ams360.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool NetSuite "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/hawksoft.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool Zoho  "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/adp.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool Zoho  "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/paychex.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool Zoho  "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/gusto.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool Zoho  "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/hero.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool Zoho  "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/zoho.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool QuickBooks "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/quickbooks.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool NetSuite "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/netsuite.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool odoo "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/odoo.png"
+              />
+            </div>
+            <div class="trust-slide">
+              <img
+                class="img-fluid"
+                alt="Accounting & Bookkeeping tool xero "
+                src="https://d1585q1wairh36.cloudfront.net/assets/accounting-lp-nov/xero.png"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container py-5" id="why-us">
+        <div class="mainHeadingPPC text-black">
+          <h2 class="font-48-30 fw-500 minParra">
+            <span>The FBSPL Difference</span>
+          </h2>
+        </div>
+        <div class="segmented-wrapper">
+          <div class="segmented">
+            <button id="btn-others" class="font-28-20 segmented__btn is-active">
+              FBSPL vs. other platforms
+            </button>
+            <button id="btn-hiring" class="font-28-20 segmented__btn">
+              FBSPL vs. Hiring In-House
+            </button>
+          </div>
+        </div>
+        <div class="row g-0" id="othersplatform">
+          <div class="col-lg-4 mt-3">
+            <div class="contractDiv">
+              <div class="tb-head lig">
+                <p class="text-black font-34-19 fw-500 mb-0">Feature</p>
+              </div>
+              <div class="">
+                <span class="font-20-16 ckBefore black"> Quality </span>
+              </div>
+              <div class="lig">
+                <span class="font-20-16 ckBefore black"> Support </span>
+              </div>
+              <div class="">
+                <span class="font-20-16 ckBefore black"> Scalability </span>
+              </div>
+              <div class="lig">
+                <span class="font-20-16 ckBefore black"> Customization </span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 mt-3">
+            <div class="contractDiv" style="background-color: #e4e4ff">
+              <div class="tb-head bg-primary">
+                <p class="text-white font-34-19 fw-500 mb-0">FBSPL</p>
+              </div>
+              <div class="">
+                <span class="font-20-16 ckBefore">
+                  We onboard only highly skilled, pre-vetted professionals.
+                </span>
+              </div>
+              <div class="">
+                <span class="font-20-16 ckBefore">
+                  Managed service with high-touch support dedicated team.</span
+                >
+              </div>
+              <div class="">
+                <span class="font-20-16 ckBefore">
+                  Fractional support that grows alongside your business.
+                </span>
+              </div>
+              <div class="">
+                <span class="font-20-16 ckBefore">
+                  Solutions tailored to your business needs, systems, and goals.
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 mt-3">
+            <div class="contractDiv">
+              <div class="tb-head lig">
+                <p class="text-primary font-34-19 fw-500 mb-0">Others</p>
+              </div>
+              <div class="">
+                <span class="font-20-16 ckBefore green">
+                  Often offshore or entry-level task-doers.
+                </span>
+              </div>
+              <div class="lig">
+                <span class="font-20-16 ckBefore green">
+                  Rotating freelancers or short-term contractors.
+                </span>
+              </div>
+              <div class="">
+                <span class="font-20-16 ckBefore green">
+                  One-size-fits-all approach.
+                </span>
+              </div>
+              <div class="lig">
+                <span class="font-20-16 ckBefore green">
+                  One-size-fits-all or rigid offerings.
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row g-0 d-none" id="hiring">
+          <div class="col-lg-4 mt-3">
+            <div class="contractDiv">
+              <div class="tb-head lig">
+                <p class="text-black font-34-19 fw-500 mb-0">Feature</p>
+              </div>
+              <div class="">
+                <span class="font-20-16 ckBefore black"> Speed to Hire </span>
+              </div>
+              <div class="lig">
+                <span class="font-20-16 ckBefore black"> Flexibility </span>
+              </div>
+              <div class="">
+                <span class="font-20-16 ckBefore black"> Overhead </span>
+              </div>
+              <div class="lig">
+                <span class="font-20-16 ckBefore black">
+                  Management Burden
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 mt-3">
+            <div class="contractDiv" style="background-color: #e4e4ff">
+              <div class="tb-head bg-primary">
+                <p class="text-white font-34-19 fw-500 mb-0">FBSPL</p>
+              </div>
+              <div class="">
+                <span class="font-20-16 ckBefore">
+                  Placement in as little as one week.
+                </span>
+              </div>
+              <div class="">
+                <span class="font-20-16 ckBefore">
+                  Adaptable month-to-month support.
+                </span>
+              </div>
+              <div class="">
+                <span class="font-20-16 ckBefore">
+                  Simple, transparent monthly fee.
+                </span>
+              </div>
+              <div class="">
+                <span class="font-20-16 ckBefore">
+                  Backed by a tailored service model.
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 mt-3">
+            <div class="contractDiv">
+              <div class="tb-head lig">
+                <p class="text-primary font-34-19 fw-500 mb-0">Others</p>
+              </div>
+              <div class="">
+                <span class="font-20-16 ckBefore green">
+                  4–8 weeks (or longer).
+                </span>
+              </div>
+              <div class="lig">
+                <span class="font-20-16 ckBefore green">
+                  Fixed hours, long-term employment.
+                </span>
+              </div>
+              <div class="">
+                <span class="font-20-16 ckBefore green">
+                  Salary, benefits, equipment, and onboarding costs.
+                </span>
+              </div>
+              <div class="lig">
+                <span class="font-20-16 ckBefore green">
+                  You manage everything yourself.
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container py-5">
+        <div class="mainHeadingPPC text-black">
+          <h2 class="font-48-30 fw-500 minParra">
+            <span>How We Work</span>
+          </h2>
+        </div>
+        <div class="minParra text-center text-black">
+          <p class="font-24-16 fw-500 mb-0">Three Steps to Financial Clarity</p>
+          <p class="font-24-16">
+            We simplify your reporting process, eliminate errors, and provide a
+            system that delivers accuracy and insight every time.
+          </p>
+        </div>
+        <img
+          src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/Group 427320874.png"
+          class="img-fluid d-none d-md-block"
+        />
+        <img
+          src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/Group 427320882.png"
+          class="img-fluid d-md-none"
+        />
+      </div>
+    </section>
+
+    <section
+      class="position-relative"
+      style="background-color: #f3f3ffcc"
+      id="Testimonial"
+    >
+      <img
+        src="https://d1585q1wairh36.cloudfront.net/assets/LP/CM/Group 164626.png"
+        class="position-absolute d-none d-lg-block"
+        style="right: 0rem; top: 3rem; height: 60%"
+      />
+      <div class="container py-5">
+        <div class="mainHeadingPPC text-black">
+          <h2 class="font-48-30 fw-500 minParra">
+            <span>Realizing your <b>vision as a team</b></span>
+          </h2>
+        </div>
+
+        <div class="testi-slider row gx-3 mt-4">
+          <div class="col-lg-4 h-auto">
+            <article class="testi-card">
+              <div>
+                <div class="testi-rating" aria-label="5 out of 5 stars">
+                  ★★★★★
+                </div>
+                <div class="font-24 text-primary text-center mt-3">
+                  Matthew Martinez, CFO
+                </div>
+              </div>
+              <p class="font-22-16 text-center mt-2 mb-1">
+                The team handled all tasks efficiently, with precision and
+                clear, consistent communication via email, messaging apps, and
+                online meetings.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-lg-4 h-auto">
+            <article class="testi-card">
+              <div class="testi-rating" aria-label="5 out of 5 stars">
+                ★★★★★
+              </div>
+              <div>
+                <div class="font-24 text-primary text-center mt-3">
+                  Brian Green, CEO
+                </div>
+              </div>
+              <p class="font-22-16 text-center mt-2 mb-1">
+                Highly praised for proactive, diligent work, the team
+                consistently meets deadlines and manages every request
+                efficiently.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-lg-4 h-auto">
+            <article class="testi-card">
+              <div>
+                <div class="testi-rating" aria-label="5 out of 5 stars">
+                  ★★★★★
+                </div>
+                <div class="font-24 text-primary text-center mt-3">
+                  Mark Wilson, Founder
+                </div>
+              </div>
+              <p class="font-22-16 text-center mt-2 mb-1">
+                Quick onboarding and effective training enable the team to grasp
+                tasks, deliver accurate results, address client needs, and
+                communicate clearly online.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="bg-gradient-up py-6"
+      style="background: linear-gradient(180deg, #001668 0%, #002cce 100%)"
+    >
+      <div class="container position-relative" style="z-index: 3">
+        <div class="row g-5">
+          <div class="col-md-7 align-content-center">
+            <h3 class="font-48-30 text-white">
+              <b>Financial Reporting Services </b> <br />
+              <span class="fw-400"
+                >See Your Numbers with New Eyes, Get Precision That Propels
+                Progress.</span
+              >
+            </h3>
+          </div>
+          <div class="col-md-5 d-none d-md-block align-content-center">
+            <img
+              src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/executives.png"
+              class="img-fluid"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="container floatingsec text-white py-4" id="Getintouch">
+      <img
+        src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/Vector (1).png"
+        class="position-absolute"
+        style="bottom: 1rem; left: 2rem; width: 120px"
+      />
+      <img
+        src="https://d1585q1wairh36.cloudfront.net/assets/LP/FR/Group 427320867.png"
+        class="position-absolute"
+        style="top: 1rem; right: 2rem; width: 80px"
+      />
+      <div class="text-center">
+        <h4 class="font-48-30">
+          Unlock Transparency That <b>Empowers Every Decision</b>
+        </h4>
+        <p class="font-24-16 mx-auto" style="max-width: 600px">
+          Discover how our financial reporting transforms raw data into
+          insightful narratives tailored for your business.
+        </p>
+      </div>
+      <div class="py-lg-4 py-2 d-flex" style="justify-content: center">
+        <form
+          id="bannerForm"
+          class="js-lp-form d-flex align-items-center"
+          data-formid="94afcf19-9902-4203-89a0-2fae5f52f228"
+        >
+          <div
+            class="form-inner align-items-center gap-4 d-block d-md-flex w-100"
+            style="max-width: 750px"
+          >
+            <div class="row flex-grow-1">
+              <div class="emailInput col-sm-12 form-step pb-3 active">
+                <input
+                  type="email"
+                  class="BanInput w-100"
+                  placeholder="Enter Email"
+                  name="email"
+                  required
+                  tabindex="-1"
+                />
+              </div>
+              <div class="col-sm-6 form-step pb-3">
+                <input
+                  type="text"
+                  class="BanInput w-100"
+                  placeholder="Full Name*"
+                  name="firstname"
+                  required
+                  tabindex="-1"
+                />
+              </div>
+              <div class="col-sm-6 form-step pb-3">
+                <input
+                  type="tel"
+                  class="BanInput w-100"
+                  placeholder="Phone*"
+                  name="phone"
+                  required
+                  oninput="this.value = this.value.replace(/[^0-9]/g, '');"
+                  tabindex="0"
+                />
+              </div>
+              <div class="col-sm-6 form-step pb-3">
+                <input
+                  type="text"
+                  class="BanInput w-100"
+                  placeholder="Website URL*"
+                  name="website"
+                  required
+                  tabindex="-1"
+                />
+              </div>
+              <div class="col-sm-6 form-step pb-3">
+                <input
+                  type="text"
+                  class="BanInput w-100"
+                  placeholder="Country*"
+                  name="country"
+                  required
+                  tabindex="-1"
+                />
+              </div>
+              <div class="col-sm-6 form-step pb-3">
+                <input
+                  type="text"
+                  class="BanInput w-100"
+                  placeholder="Share your requirement"
+                  name="share_your_requirement"
+                  tabindex="-1"
+                />
+              </div>
+            </div>
+            <div id="submitBtnContainer" class="pb-3">
+              <button
+                type="submit"
+                id="nextBtn"
+                class="whiteBtn font-28-20 fw-500 w-100 d-flex justify-content-center align-items-center"
+                style="padding: 19px 25px; max-height: 70px"
+              >
+                Talk to our experts
+                <img
+                  src="https://d1585q1wairh36.cloudfront.net/assets/LP/BCTA.png"
+                  width="30"
+                  class="ms-3"
+                />
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <section class="position-relative py-5">
+      <img
+        src="https://d1585q1wairh36.cloudfront.net/assets/LP/CM/Group 164626.png"
+        class="position-absolute d-none d-lg-block"
+        style="right: 0rem; top: 3rem; height: 40%"
+      />
+      <div class="container">
+        <div class="mainHeadingPPC text-black">
+          <h2 class="font-48-30 fw-500 minParra">
+            <span>Frequently Ask Questions</span>
+          </h2>
+        </div>
+        <div class="accordion mt-4" id="accordionFAQ">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button
+                class="accordion-button font-24-16 collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#OutsourcingBenefitsPC"
+                aria-expanded="true"
+                aria-controls="OutsourcingBenefitsPC"
+              >
+                What types of financial analysis and reporting do you provide?
+              </button>
+            </h2>
+            <div
+              id="OutsourcingBenefitsPC"
+              class="accordion-collapse collapse"
+              aria-labelledby="headingOne"
+              data-bs-parent="#accordionFAQ"
+            >
+              <div class="accordion-body">
+                We specialize in financial analysis reports and detailed
+                financial analysis and reporting that include variance insights,
+                forecasting, departmental performance, and historical reviews.
+                These analyses help organizations identify growth opportunities
+                and mitigate risks.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button
+                class="accordion-button font-24-16 collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#QuickStartPC"
+                aria-expanded="false"
+                aria-controls="QuickStartPC"
+              >
+                How do you ensure accuracy and compliance in financial
+                accounting and reporting?
+              </button>
+            </h2>
+            <div
+              id="QuickStartPC"
+              class="accordion-collapse collapse"
+              aria-labelledby="headingTwo"
+              data-bs-parent="#accordionFAQ"
+            >
+              <div class="accordion-body">
+                We follow GAAP and IFRS standards while using strict validation
+                processes. Our team prepares reliable financial accounting and
+                reporting outputs, including reconciliation checks and
+                compliance reviews, to eliminate discrepancies and strengthen
+                data integrity.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button
+                class="accordion-button font-24-16 collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#ServicesP"
+                aria-expanded="false"
+                aria-controls="ServicesP"
+              >
+                What is included in your order to cash process (O2C) support?
+              </button>
+            </h2>
+            <div
+              id="ServicesP"
+              class="accordion-collapse collapse"
+              aria-labelledby="headingThree"
+              data-bs-parent="#accordionFAQ"
+            >
+              <div class="accordion-body">
+                Our order to cash process solutions cover the full cycle from
+                order handling to collections. This includes credit management,
+                claims resolution, and cash application, helping businesses
+                accelerate revenue recognition and maintain financial stability.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFour">
+              <button
+                class="accordion-button font-24-16 collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#DataSecurityP"
+                aria-expanded="false"
+                aria-controls="DataSecurityP"
+              >
+                Can you prepare customized financial statements in accounting
+                for my industry?
+              </button>
+            </h2>
+            <div
+              id="DataSecurityP"
+              class="accordion-collapse collapse"
+              aria-labelledby="headingFour"
+              data-bs-parent="#accordionFAQ"
+            >
+              <div class="accordion-body">
+                Absolutely. Whether you need sector-specific financial
+                accounting services for manufacturing, retail, or insurance, we
+                prepare tailored financial statements in accounting and analysis
+                reports that match your compliance and reporting needs.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingFive">
+              <button
+                class="accordion-button font-24-16 collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#WhyFBSPLP"
+                aria-expanded="false"
+                aria-controls="WhyFBSPLP"
+              >
+                How often will I receive financial accounting and reporting
+                outputs?
+              </button>
+            </h2>
+            <div
+              id="WhyFBSPLP"
+              class="accordion-collapse collapse"
+              aria-labelledby="headingFive"
+              data-bs-parent="#accordionFAQ"
+            >
+              <div class="accordion-body">
+                The frequency is flexible. Depending on your business needs, we
+                can deliver weekly dashboards, monthly summaries, quarterly
+                reviews, or annual financial accounting and reporting packages
+                for leadership, audits, and compliance purposes.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingSix">
+              <button
+                class="accordion-button font-24-16 collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#WhyFBSPLP23"
+                aria-expanded="false"
+                aria-controls="WhyFBSPLP23"
+              >
+                How can outsourcing finance and accounting services benefit my
+                business?
+              </button>
+            </h2>
+            <div
+              id="WhyFBSPLP23"
+              class="accordion-collapse collapse"
+              aria-labelledby="headingSix"
+              data-bs-parent="#accordionFAQ"
+            >
+              <div class="accordion-body">
+                By partnering with experienced finance and accounting
+                outsourcing companies, businesses reduce costs, gain accuracy,
+                and save time. Through outsourcing finance and accounting
+                services, you also get access to skilled experts and advanced
+                reporting tools without the overhead of hiring full-time staff.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-secondary-70">
+      <div class="container py-2">
+        <div class="d-sm-flex d-block justify-content-between">
+          <a href="tel:+12409790061">
+            <div class="d-flex pb-3 pb-md-0">
+              <span class="align-self-center"
+                ><img
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/phone-call.svg"
+                  alt="UNITED STATES"
+                  width="50"
+              /></span>
+              <div class="font-20">
+                <h4 class="text-primary bold font-28-20 fw-500">
+                  UNITED STATES
+                </h4>
+                <span class="text-light font-28-20 call_btn_outsourcing"
+                  >+1-240-979-0061</span
+                >
+              </div>
+            </div>
+          </a>
+
+          <a href="tel:+12409790061">
+            <div class="d-flex pb-3 pb-md-0">
+              <span class="align-self-center"
+                ><img
+                  src="https://d2x053sc4cmboc.cloudfront.net/LP/Accounting&Bookkeeping/phone-call.svg"
+                  alt="CANADA"
+                  width="50"
+              /></span>
+              <div class="font-20">
+                <h4 class="text-primary bold font-28-20 fw-500">CANADA</h4>
+                <span class="text-light font-28-20 call_btn_outsourcing"
+                  >+1-240-979-0061</span
+                >
+              </div>
+            </div>
+          </a>
+          <div class="d-sm-flex d-block">
+            <div>
+              <h4 class="font-20 text-primary font-28-20 fw-500">FOLLOW</h4>
+              <div class="d-flex flex-wrap">
+                <div>
+                  <a
+                    href="https://www.facebook.com/FBSPLTeam"
+                    target="_blank"
+                    title="Facebook"
+                    rel="nofollow"
+                    class="footerLink"
+                    ><img
+                      alt="facebook"
+                      class="logo upTranslate me-3"
+                      width="30"
+                      src="https://d1585q1wairh36.cloudfront.net/assets/Icon/facebook.svg"
+                  /></a>
+                </div>
+                <div>
+                  <a
+                    href="https://twitter.com/FBSPLTeam"
+                    target="_blank"
+                    title="Twitter"
+                    class="footerLink"
+                    ><img
+                      alt="twitter"
+                      class="logo upTranslate me-3"
+                      width="30"
+                      src="https://d1585q1wairh36.cloudfront.net/assets/Icon/twitter.svg"
+                  /></a>
+                </div>
+                <div>
+                  <a
+                    href="https://www.youtube.com/@FBSPLTeam"
+                    target="_blank"
+                    title="Youtube"
+                    rel="nofollow"
+                    class="footerLink"
+                    ><img
+                      alt="youtube"
+                      class="logo upTranslate me-3"
+                      width="30"
+                      src="https://d1585q1wairh36.cloudfront.net/assets/Icon/youtube.svg"
+                  /></a>
+                </div>
+                <div>
+                  <a
+                    href="https://www.instagram.com/fbsplteam/"
+                    target="_blank"
+                    title="Instagram"
+                    rel="nofollow"
+                    class="footerLink"
+                    ><img
+                      alt="instagram"
+                      class="logo upTranslate me-3"
+                      width="30"
+                      src="https://d1585q1wairh36.cloudfront.net/assets/Icon/instagram.svg"
+                  /></a>
+                </div>
+                <div>
+                  <a
+                    href="https://www.linkedin.com/company/fbsplteam"
+                    target="_blank"
+                    title="LinkedIn"
+                    rel="nofollow"
+                    class="footerLink"
+                    ><img
+                      alt="linkedin"
+                      class="logo upTranslate me-3"
+                      width="30"
+                      src="https://d1585q1wairh36.cloudfront.net/assets/Icon/linkedin.svg"
+                  /></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="py-3">
+        <div class="container">
+          <div class="text-primary text-center">
+            <div class="fs-16">
+              © <span id="year"></span> All Rights Reserved - Fusion Business
+              Solutions (P) Limited
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+  <script
+    charset="utf-8"
+    type="text/javascript"
+    src="//js.hsforms.net/forms/embed/v2.js"
+  ></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script>
+    (function () {
+      document.querySelectorAll(".js-lp-form").forEach(initForm);
+
+      function initForm(form) {
+        const steps = form.querySelectorAll(".form-step");
+        const emailInput = form.querySelector('input[name="email"]');
+        const phoneInput = form.querySelector('input[name="phone"]');
+        const formInner = form.querySelector(".form-inner");
+        const emailInputDiv = form.querySelector(".emailInput");
+        const submitBtnWrap = form.querySelector(".submitBtnContainer");
+        const formId = "6002a215-cf06-491e-8e8c-ccaf3c851f1f";
+
+        // expand remaining fields once email has some value
+        emailInput?.addEventListener("input", () => {
+          if (emailInput.value.trim() === "") return;
+
+          // expand only once
+          if (form.dataset.expanded === "1") return;
+          form.dataset.expanded = "1";
+
+          steps.forEach((step) => {
+            step.classList.add("active");
+            const input = step.querySelector("input");
+            if (input) input.tabIndex = "0";
+          });
+
+          formInner.classList.add("d-block");
+          formInner.classList.remove("d-md-flex");
+
+          emailInputDiv?.classList.add("col-sm-6");
+          emailInputDiv?.classList.remove("col-sm-12");
+
+          submitBtnWrap?.classList.remove("input_group");
+        });
+
+        phoneInput?.addEventListener("input", () => {
+          phoneInput.value = phoneInput.value.replace(/[^0-9]/g, "");
+        });
+
+        const firstName = form.querySelector('input[name="firstname"]');
+        firstName?.addEventListener("input", () => {
+          const v = firstName.value;
+          if (!/^[A-Za-z\s]*$/.test(v))
+            firstName.value = v.replace(/[^A-Za-z\s]/g, "");
+        });
+
+        form.addEventListener("submit", async (e) => {
+          e.preventDefault();
+
+          const payload = {
+            firstname: form.elements["firstname"]?.value?.trim() || "",
+            phone: form.elements["phone"]?.value?.trim() || "",
+            email: form.elements["email"]?.value?.trim() || "",
+            website: form.elements["website"]?.value?.trim() || "",
+            country: form.elements["country"]?.value?.trim() || "",
+            share_your_requirement:
+              form.elements["share_your_requirement"]?.value?.trim() || "",
+          };
+
+          try {
+            const res = await fetch(
+              `https://api.hsforms.com/submissions/v3/integration/submit/23620181/${formId}`,
+              {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                  fields: [
+                    { name: "firstname", value: payload.firstname },
+                    { name: "email", value: payload.email },
+                    { name: "phone", value: payload.phone },
+                    { name: "website", value: payload.website },
+                    { name: "country", value: payload.country },
+                    {
+                      name: "share_your_requirement",
+                      value: payload.share_your_requirement,
+                    },
+                  ],
+                }),
+              }
+            );
+
+            if (!res.ok) throw new Error(`HubSpot error: ${res.status}`);
+
+            form.reset();
+            window.location.href =
+              "https://www.fbspl.com/financial-solution-lp-2025/thank-you.html";
+          } catch (err) {
+            console.error(err);
+            alert("Error submitting form. Please try again.");
+          }
+        });
+      }
+    })();
+
+    function closeNavbar() {
+      const navbarCollapse = document.getElementById("navbarSupportedContent");
+      const bsCollapse = new bootstrap.Collapse(navbarCollapse, {
+        toggle: false,
+      });
+      bsCollapse.hide();
+    }
+
+    (function setYear() {
+      document.getElementById("year").textContent = new Date().getFullYear();
+    })();
+    $(document).ready(function () {
+      const words = [
+        "reporting",
+        "compliance assurance",
+        "trend analysis",
+        "variance insights",
+        "cash flow monitoring",
+        "KPI tracking",
+      ];
+
+      let wordIndex = 0;
+      let charIndex = 0;
+      let isDeleting = false;
+      const typeSpeed = 100;
+      const deleteSpeed = 50;
+      const pauseBetweenWords = 1000;
+
+      function typeWriter() {
+        let currentWord = words[wordIndex];
+        let displayText = currentWord.substring(0, charIndex);
+        $("#typewriter").text(displayText);
+
+        if (!isDeleting && charIndex < currentWord.length) {
+          charIndex++;
+          setTimeout(typeWriter, typeSpeed);
+        } else if (isDeleting && charIndex > 0) {
+          charIndex--;
+          setTimeout(typeWriter, deleteSpeed);
+        } else {
+          isDeleting = !isDeleting;
+          if (!isDeleting) {
+            wordIndex = (wordIndex + 1) % words.length;
+          }
+          setTimeout(typeWriter, pauseBetweenWords);
+        }
+      }
+
+      typeWriter();
+    });
+    function animateCounter($element) {
+      var countTo = $element.attr("data-countto");
+      var countDuration = parseInt($element.attr("data-duration"));
+
+      $({ counter: $element.text() }).animate(
+        {
+          counter: countTo,
+        },
+        {
+          duration: countDuration,
+          easing: "linear",
+          step: function () {
+            $element.text(Math.floor(this.counter).toLocaleString());
+          },
+          complete: function () {
+            $element.text(this.counter.toLocaleString());
+          },
+        }
+      );
+    }
+
+    const observer = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const $counter = $(entry.target);
+
+            if (!$counter.hasClass("animated")) {
+              animateCounter($counter);
+              $counter.addClass("animated");
+            }
+          }
+        });
+      },
+      {
+        threshold: 0.5,
+      }
+    );
+
+    $(".counter").each(function () {
+      observer.observe(this);
+    });
+    const badge = document.querySelector(".floating-badge");
+
+    const targets = Array.from(
+      document.querySelectorAll("[data-badge-target]")
+    );
+
+    const visible = new Set();
+
+    const observer1 = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) visible.add(entry.target);
+          else visible.delete(entry.target);
+        });
+        badge.classList.toggle("hide", visible.size === 0);
+      },
+      {
+        threshold: 0.6,
+        rootMargin: "0px 0px -10% 0px",
+      }
+    );
+
+    // Start observing the two sections
+    targets.forEach((el) => observer1.observe(el));
+  </script>
+  <script>
+    (() => {
+      const root = document.getElementById("cardStack");
+      const stack = root.querySelector(".stack");
+      let cards = Array.from(stack.querySelectorAll(".stack-card"));
+
+      // ----- helpers
+      const cssVar = (name, el = document.documentElement) =>
+        parseFloat(getComputedStyle(el).getPropertyValue(name)) || 0;
+      const getGap = () => cssVar("--stack-gap") || 16;
+
+      // Build a centered, fanned stack for N cards
+      function buildPositions(n) {
+        const gap = getGap(); // vertical peek
+        const xStep = 29; // px spread per slot (wider/narrower fan)
+        const rotStep = 7; // deg rotation per slot
+        const scaleStep = 0.03; // scale drop per slot
+        const minScale = 0.2;
+        const minO = 0.72;
+
+        const xStart = -((n - 1) * xStep) / 2; // center fan
+        const rotStart = -((n - 1) * rotStep) / 2;
+
+        const positions = [];
+        for (let i = 0; i < n; i++) {
+          const scale = Math.max(1 - i * scaleStep, minScale);
+          const o = Math.max(1 - i * 0.04, minO);
+          positions.push({
+            x: Math.round(xStart + i * xStep),
+            y: i * gap,
+            scale,
+            rot: Math.round(rotStart + i * rotStep),
+            z: n - i,
+            o,
+          });
+        }
+        return positions;
+      }
+
+      let POSITIONS = buildPositions(cards.length);
+
+      // initial layout (no animation)
+      function placeCards() {
+        if (POSITIONS.length !== cards.length)
+          POSITIONS = buildPositions(cards.length);
+        cards.forEach((card, i) => {
+          const p = POSITIONS[i];
+          gsap.set(card, {
+            x: p.x,
+            y: p.y,
+            scale: p.scale,
+            rotateZ: p.rot,
+            zIndex: p.z,
+            opacity: p.o,
+          });
+        });
+      }
+
+      // advance: front → back, others shift forward one slot
+      function rotateOnce(tl, dur = 0.8) {
+        cards.forEach((card, i) => {
+          const next = POSITIONS[(i + 1) % POSITIONS.length];
+          tl.to(
+            card,
+            {
+              x: next.x,
+              y: next.y,
+              scale: next.scale,
+              rotateZ: next.rot,
+              opacity: next.o,
+              zIndex: next.z,
+              ease: "power2.out",
+              duration: dur,
+            },
+            0
+          );
+        });
+        // reorder array (old front becomes last)
+        cards.push(cards.shift());
+      }
+
+      // loop timeline: ~3s per advance (0.8s motion + 2.2s pause)
+      let master = gsap.timeline({ repeat: -1, paused: true });
+      function buildLoop() {
+        master.clear();
+        const moveDur = 0.8; // motion time
+        const idle = 2.2; // pause time (set to 3 for strict 3s pause)
+        for (let i = 0; i < POSITIONS.length; i++) {
+          master.add(() => {
+            const tl = gsap.timeline();
+            rotateOnce(tl, moveDur);
+            return tl;
+          });
+          master.to({}, { duration: idle });
+        }
+      }
+
+      // hover/focus pause
+      root.addEventListener("mouseenter", () => master.pause());
+      root.addEventListener("mouseleave", () => master.play());
+      root.addEventListener("focusin", () => master.pause());
+      root.addEventListener("focusout", () => master.play());
+
+      // start/stop when in view
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              if (
+                !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+              )
+                master.play();
+            } else {
+              master.pause(0);
+            }
+          });
+        },
+        { threshold: 0.2 }
+      );
+
+      // responsive: rebuild spacing on resize (because --stack-gap can change)
+      let resizeRaf;
+      window.addEventListener("resize", () => {
+        cancelAnimationFrame(resizeRaf);
+        resizeRaf = requestAnimationFrame(() => {
+          POSITIONS = buildPositions(cards.length);
+          placeCards();
+        });
+      });
+
+      // init
+      placeCards();
+      buildLoop();
+      io.observe(root);
+    })();
+  </script>
+
+  <script>
+    $(function () {
+      $(".testi-slider").slick({
+        slidesToShow: 3,
+        slidesToScroll: 1,
+        centerMode: true,
+        centerPadding: "0",
+        arrows: false,
+        dots: false,
+        infinite: true,
+        autoplay: true,
+        autoplaySpeed: 4000,
+        speed: 600,
+        cssEase: "ease",
+        adaptiveHeight: true,
+        responsive: [
+          {
+            breakpoint: 768,
+            settings: {
+              arrows: false,
+              slidesToShow: 1,
+            },
+          },
+        ],
+      });
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script>
+    particlesJS("particles-js", {
+      particles: {
+        number: {
+          value: 80,
+          density: { enable: true, value_area: 800 },
+        },
+        color: { value: "#ffffff" },
+        shape: { type: "circle" },
+        opacity: {
+          value: 0.7,
+          random: false,
+        },
+        size: {
+          value: 3,
+          random: true,
+        },
+        line_linked: {
+          enable: true,
+          distance: 150,
+          color: "#ffffff",
+          opacity: 0.4,
+          width: 1,
+        },
+        move: {
+          enable: true,
+          speed: 2,
+          direction: "none",
+          random: false,
+          straight: false,
+          out_mode: "out",
+          bounce: false,
+        },
+      },
+      interactivity: {
+        detect_on: "canvas",
+        events: {
+          onhover: { enable: true, mode: "repulse" },
+          onclick: { enable: true, mode: "push" },
+        },
+        modes: {
+          repulse: { distance: 100 },
+          push: { particles_nb: 4 },
+        },
+      },
+      retina_detect: true,
+    });
+
+    const READ_MORE_HTML = "Read More";
+    const READ_LESS_HTML = "Read Less";
+
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest(".read-more-btn1");
+      if (!btn) return;
+
+      const card = btn.closest(".service-card");
+      const expandedCards = document.querySelectorAll(".service-card.expanded");
+
+      if (card.classList.contains("expanded")) {
+        card.classList.remove("expanded");
+        btn.innerHTML = READ_MORE_HTML;
+        return;
+      }
+
+      expandedCards.forEach((c) => {
+        c.classList.remove("expanded");
+        const b = c.querySelector(".read-more-btn1");
+        if (b) b.innerHTML = READ_MORE_HTML;
+      });
+
+      // Expand the clicked one
+      card.classList.add("expanded");
+      btn.innerHTML = READ_LESS_HTML;
+    });
+
+    const collapseExpanded = () => {
+      const expandedCards = document.querySelectorAll(".service-card.expanded");
+      if (!expandedCards.length) return;
+
+      expandedCards.forEach((c) => {
+        c.classList.remove("expanded");
+        const b = c.querySelector(".read-more-btn1");
+        if (b) b.innerHTML = READ_MORE_HTML;
+      });
+    };
+
+    const btnOthers = document.getElementById("btn-others");
+    const btnHiring = document.getElementById("btn-hiring");
+    const othersSection = document.getElementById("othersplatform");
+    const hiringSection = document.getElementById("hiring");
+    function toggleSections(showOthers) {
+      if (showOthers) {
+        othersSection.classList.remove("d-none");
+        hiringSection.classList.add("d-none");
+        btnOthers.classList.add("is-active");
+        btnHiring.classList.remove("is-active");
+      } else {
+        othersSection.classList.add("d-none");
+        hiringSection.classList.remove("d-none");
+        btnOthers.classList.remove("is-active");
+        btnHiring.classList.add("is-active");
+      }
+    }
+
+    btnOthers.addEventListener("click", () => toggleSections(true));
+    btnHiring.addEventListener("click", () => toggleSections(false));
+
+    // document.querySelectorAll(".service-card").forEach((icon) => {
+    //   const img = document.getElementById("imgChange");
+    //   const hoverSrc = icon.getAttribute("data-hover");
+    //   if (!hoverSrc) return;
+    //   icon.addEventListener("mouseenter", () => {
+    //     img.src = hoverSrc;
+    //   });
+    // });
+  </script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const section = document.querySelector(".what-we-offer-section");
+      const cards = document.querySelectorAll(".whatCard");
+      let lastScrollY = window.scrollY;
+      let scrollListenerActive = false;
+
+      // 1. Pre-calculate initial card top values and add a 'slide-out' class initially
+      cards.forEach((card) => {
+        // Store the sticky 'top' value as a number for comparison
+        card.topValue = parseFloat(card.dataset.stickyTop || 0);
+        // Ensure cards start in the hidden (slide-out) state
+        card.classList.add("slide-out");
+      });
+
+      // 2. Define the main scroll handler function
+      const handleCardAnimations = () => {
+        const currentScrollY = window.scrollY;
+
+        cards.forEach((card) => {
+          const cardContainer = card.closest(".cards-container");
+          // Calculate the card's absolute sticking point in the document
+          // This is the total scroll distance from the top of the page to the point where the card 'sticks'
+          const cardAbsoluteStickPoint =
+            cardContainer.offsetTop + card.offsetTop;
+          const cardStickyPointOffset = card.topValue;
+
+          // --- Condition for "Stuck" (Slide-In) ---
+          // Check if the current scroll position is past the point where the card should stick
+          if (
+            currentScrollY + cardStickyPointOffset >=
+            cardAbsoluteStickPoint
+          ) {
+            if (!card.classList.contains("slide-in")) {
+              // Add slide-in class after delay for staggered appearance
+              setTimeout(() => {
+                card.classList.add("slide-in");
+                card.classList.remove("slide-out");
+              }, parseInt(card.dataset.delay || 0));
+            }
+          }
+
+          // --- Condition for "Unstuck" (Slide-Out) ---
+          // The card is not stuck (user scrolled up past its original start point)
+          else {
+            if (card.classList.contains("slide-in")) {
+              // Apply slide-out effect immediately when condition is met
+              setTimeout(() => {
+                card.classList.remove("slide-in");
+                card.classList.add("slide-out");
+              }, 50); // Small stagger for exit
+            }
+          }
+        });
+
+        lastScrollY = currentScrollY;
+      };
+
+      // 3. Set up the Intersection Observer to control when the animation activates
+      const observerOptions = {
+        root: null, // relative to the viewport
+        rootMargin: "0px",
+        // *** 0.7 means the callback fires when 70% of the target is visible ***
+        threshold: 0,
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            // Section is 70% visible: Activate the scroll listener
+            if (!scrollListenerActive) {
+              window.addEventListener("scroll", handleCardAnimations);
+              scrollListenerActive = true;
+              // Run animation check immediately in case the threshold was met on load
+              handleCardAnimations();
+            }
+          } else {
+            // Section drops below 70% visibility: Deactivate the scroll listener
+            if (scrollListenerActive) {
+              window.removeEventListener("scroll", handleCardAnimations);
+              scrollListenerActive = false;
+
+              // OPTIONAL: Force all cards to slide out when the section leaves view
+              // if you want a clean state when scrolling away.
+              cards.forEach((card) => {
+                card.classList.remove("slide-in");
+                card.classList.add("slide-out");
+              });
+            }
+          }
+        });
+      }, observerOptions);
+
+      // Start observing the "What We Offer" section
+      if (section) {
+        observer.observe(section);
+      }
+    });
+  </script>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+    crossorigin="anonymous"
+  ></script>
+</html>
